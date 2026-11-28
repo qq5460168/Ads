@@ -7,51 +7,27 @@
 #360
 !! ====================== 360 广告拦截【保留软件管家 & 软件升级】 ======================
 ! 360广告域名
-||ad.360.cn^
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
 ||ad.iot.360.cn^
-||ad.360safe.com^
-||adv.360.cn^
-||adpop.360.cn^
-||adlog.360.cn^
 ! 360统计/埋点/遥测上报（不影响升级，只阻断上报）
-||log.360.cn^
-||stat.360.cn^
-||report.360.cn^
-||upload.360.cn^
-||trace.360.cn^
-||data.360.cn^
-||mcloud.360.cn^
-||cloud.360safe.com^
 ||mvconf.cloud.360safe.com^
 ||mclean.cloud.360safe.com^
 ! 360壁纸专项拦截（壁纸广告，不影响软件管家）
 ||bizhi.360.cn^
 ||wallpaper.360.cn^
 ||wp.360.cn^
-||pic.bizhi.360.cn^
-||recommend.bizhi.360.cn^
 ! 弹窗、消息推送、推广广告（不包含升级/下载核心域名）
-||pop.360.cn^
-||msg.360.cn^
-||notice.360.cn^
-||push.360.cn^
 ! 360搜索/浏览器广告推荐
 ||s.360.cn^
 ||f.360.cn^
 ||so.360.cn^
-||sp.360.cn^
 ! 360手机卫士 / 360手机助手广告
 ||m.360.cn^
 ||mapp.360.cn^
-||appstore.360.cn^
 ||app.360.cn^
 ! 360游戏大厅、推广、软件推荐广告
 ||game.360.cn^
-||gamead.360.cn^
-||tuiguang.360.cn^
-||promo.360.cn^
 ! ====== 360壁纸 PC客户端 完整拦截 ======
 ||bizhi.360.cn^
 ||wallpaper.apc.360.cn^
@@ -273,7 +249,6 @@
 #Umeng | 友盟
 ||ulogs.umeng.com^
 ||umeng.co^
-||ar.umeng.com^
 ||msg.umengcloud.com^
 ||errlog.umeng.com^
 ||plbslog.umeng.com^
@@ -523,7 +498,6 @@
 ||nl-rcd.iqiyi.com^
 ||bar-i.iqiyi.com^
 ||iqiyi-mipdx.cn.miaozhen.com^
-||newstreamcdncmnet.inter.iqiyi.com^
 ||emoticon-sns.iqiyi.com^
 ||tkcloud.iqiyi.com^
 ||qosp.iqiyi.com^
@@ -541,7 +515,6 @@
 ||liveats-vod.video.iqiyi.com^
 ||search.video.iqiyi.com^
 ||msgv6.qy.net^
-||phnpush.iqiyi.com^
 ||swan-api.iqiyi.com^
 ||api-yuedu.iqiyi.com^
 ||file-yuedu.iqiyi.com^
@@ -1372,7 +1345,6 @@
 ##翡翠影视
 ||guanggao-prod.cn-shanghai.log.aliyuncs.com^
 ||errnotice.oss-cn-shenzhen.aliyuncs.com^
-||stun.syncthing.net^
 ||h.wymwyma.cn^
 
 !微软遥测
@@ -1551,273 +1523,200 @@
 ||api.eu.hismarttv.com^
 ||api.sa.hismarttv.com^
 
-#安逸花
-||vayh.msxf.com^
-||anyihua.msxf.com^
+! ========== 安逸花 / 马上消费金融 ==========
 ||msxf.com^
-#度小满
-||w1.dxmstatic.com^
-||umoney.dxmstatic.com^
-||bi-sensors.duxiaoman.com^
-||app.duxiaomanfintech.com^
-||xindai.duxiaoman.com^
-||app.duxiaoman.com^
+! ========== 度小满（有钱花） ==========
 ||duxiaoman.com^
-#众安金融
+||duxiaomanfintech.com^
+||dxmstatic.com^
+! ========== 众安金融 / 众安贷 ==========
 ||wm4.cn^
-||tfrpapi.shanghaihagai.com^
 ||n4q.cn^
-#马上消费
-||u.msxf.com^
-#滴滴数科
+||shanghaihagai.com^
+||zaxdcredit.cn^
+||zaxdcredit.com^
+||zhongan.io^
+||finance-gateway.diandian.com.cn^
+! ========== 滴滴数科 ==========
 ||v.didi.cn^
 ||c.didi.cn^
-#招联金融
+! ========== 招联金融 ==========
 ||mucf.cc^
-#携程金融
+! ========== 携程金融 ==========
 ||t.ctrip.cn^
-#天星金融
+! ========== 天星金融（小米） ==========
 ||help.jr.mi.com^
 ||f.airstar.com^
-#360借贷
+! ========== 360 借贷 / 360 数科 ==========
 ||xjietiao.com^
 ||360shuke.com^
-#分期乐
-||www.fenqile.com^
-||opengw.xiaoying.com^
-||cresauth1.fenqile.cn^
-||action.fenqile.com^
-||cres.fenqile.cn^
-||cresauth.fenqile.cn^
-||cresauth2.fenqile.cn^
-||dc.fenqile.com^
-||coss-shark-down.fenqile.com^
-||cm.m.fenqile.com^
-||coss-fit.fenqile.com^
-||bridge.fenqile.com^
-||szl-oa-other-default.gtm.fenqile.com^
-||zone-szl-moblie-app.gtm.fenqile.com^
-#小赢
-||cardloan.xiaoying.com^
-#快贷
-||www.cdkuaidai.com^
-#宜人贷
-||www.yirendai.com^
-#拍拍贷
-||ac.ppdaicdn.com^
-||maumkt.ppdaicdn.com^
-||r.ppdai.com^
-||ld.ppdai.com^
-#众安贷
-||tfurl.zaxdcredit.cn^
-||pub-osscdn.zaxdcredit.com^
-||static-seraph.zhongan.io^
-||finance-gateway.diandian.com.cn^
-||seraph-cdn.zhongan.io^
-#宜享花
-||www.yxh1.cn^
-||static.yxh1.cn^
-#洋钱罐
-||appweb.yangqianguan.com^
-||static-ali.yangqianguan.com^
-||api.yangqianguan.com^
-||public.yangqianguan.com^
-||public-test.yangqianguan.com^
-||sentry.fintopia.tech^
-#融逸花
-||slbh5.youkawallet.com^
-||ninformation.15dai.cn^
-||apih5.yocdk.com^
-||gw.yoccj.cn^
-#龙享花
+! ========== 分期乐 / 乐信 ==========
+||fenqile.com^
+||fenqile.cn^
+! ========== 小赢 / 小赢卡贷 ==========
+||xiaoying.com^
+! ========== 快贷 ==========
+||cdkuaidai.com^
+! ========== 宜人贷 ==========
+||yirendai.com^
+! ========== 拍拍贷（信也） ==========
+||ppdai.com^
+||ppdaicdn.com^
+! ========== 宜享花 ==========
+||yxh1.cn^
+! ========== 洋钱罐 ==========
+||yangqianguan.com^
+||fintopia.tech^
+! ========== 融逸花 ==========
+||youkawallet.com^
+||15dai.cn^
+||yocdk.com^
+||yoccj.cn^
+! ========== 龙享花 ==========
 ||longshangxiaodai.cn^
-#钱多多
+! ========== 钱多多 ==========
 ||d.com.cn^
-#乐享借
+! ========== 乐享借 ==========
 ||xcwl.tech^
-||web.xurongwl.com^
-||apk.xurongwl.com^
-||upload.xurongwl.com^
-#微银信用
-||yxtapi.wuzhouali.top^
-#借钱呗
-||jqbapiweb.wzyzxedkgs.com^
-||jqb.wzyzxedkgs.com^
-#薇钱包
-||wqbapi.veredloanweb.com^
-||wqbweb.veredloanweb.com^
-#惠融钱包
+||xurongwl.com^
+! ========== 微银信用 ==========
+||wuzhouali.top^
+! ========== 借钱呗 ==========
+||wzyzxedkgs.com^
+! ========== 薇钱包 ==========
+||veredloanweb.com^
+! ========== 惠融钱包 ==========
 ||f3q.cn^
-||m1.h5.ygmicroloan.com^
-||api.hrshuke.cn^
-#信用分
+||ygmicroloan.com^
+||hrshuke.cn^
+! ========== 信用飞 / 信用分 ==========
 ||fh4.cn^
-||flow.xinyongfei.cn^
-||m-v8.duzhongkj.com^
-||gw.xinfei.cn^
-||feanalysisprod.xinfei.cn^
-||api.xinfei.cn^
-||xyf-test.oss-cn-beijing.aliyuncs.com^
-||event-tracking.xinfei.cn^
+||xinyongfei.cn^
+||duzhongkj.com^
+||xinfei.cn^
 ||sr0.cn^
 ||sr0.cn.w.kunlunaq.com^
-#好分期
-||w9t.cn^
+||xyf-test.oss-cn-beijing.aliyuncs.com^
+! ========== 好分期 ==========
 ||ql7.cn^
 ||ql7.cn.w.kunlunaq.com^
-||www.51hicard.com^
-||datahub.haohuan.com^
-||www.haohuan.com^
-#吉用花
+||51hicard.com^
+||haohuan.com^
+! ========== 吉用花 ==========
 ||g94.cn^
-#小花钱包
-||s.xh1.cn^
+! ========== 小花钱包 ==========
+||xhqb.com^
+||xhqbapp.com^
+||xh1.cn^
 ||cdn.xinstall.com^
-||sp.xhqb.com^
-||sen.xh1.cn^
-||s2.xh1.cn^
-||sp.xhqbapp.com^
-#极融平台
-||static.niwodai.com^
-||gio-hub.jirongyunke.com^
-||sta.jirongyunke.net^
-||statictest.niwodai.com^
-||static5.niwodai.com^
-||applet.cftcredit.com^
-||applet-static.cftcredit.com^
-#保险专家
+! ========== 极融 / 你我贷 ==========
+||niwodai.com^
+||jirongyunke.com^
+||jirongyunke.net^
+||cftcredit.com^
+! ========== 保险专家 ==========
 ||y3m.cn^
-#国美金融
+! ========== 国美金融 ==========
 ||ez4.cn^
-||jie.gomemyf.com^
-||sms.gomemyf.com^
-||static.gomefinance.com.cn^
-||datasink-sensorsdata.gomefinance.com.cn^
-#小辉付
-||r.yhyunjin.com^
-||ld.yhyunjin.com^
+||gomemyf.com^
+||gomefinance.com.cn^
+! ========== 小辉付 ==========
 ||yhyunjin.com^
-#分子借钱
-||zd.fzmf.cn^
-#小辉付
 ||j5z.cn^
 ||j5z.cn.w.kunlunaq.com^
-#安心花
-||uk.sgrrz.cn^
-#桔小花
-! ========== 桔子数科全系（桔小花/桔多多/宜口袋）主域名拦截 ==========
+! ========== 分子借钱 ==========
+||fzmf.cn^
+! ========== 安心花 ==========
+||sgrrz.cn^
+! ========== 桔子数科（桔小花/桔多多/宜口袋） ==========
 ||juzijinke.com^
 ||juzishuke.com^
 ||juhuiwangluokeji.com^
-! 双协议拦截，防止IPv4/IPv6绕过过滤
-||juzijinke.com^$dnstype=A
-||juzijinke.com^$dnstype=AAAA
-||juzishuke.com^$dnstype=A
-||juzishuke.com^$dnstype=AAAA
-||juhuiwangluokeji.com^$dnstype=A
-||juhuiwangluokeji.com^$dnstype=AAAA
-! ========== APP接口、商城、静态资源、风控埋点子域名 ==========
-||api.juzijinke.com^
-||mall.juzijinke.com^
-||static.juzijinke.com^
-||track.juzijinke.com^
-||loan-track.juzishuke.com^
-||push.juzidata.com^
-||ad.juziloan.com^
-||stat.juzitrack.com^
-! 宜口袋主站拦截
-||juhuiwangluokeji.com^
-! ========== 桔多多/桔子数科主域名全拦截 ==========
-||juzijinke.com^
-||juzishuke.com^
-! 同时拦截IPv4 A记录、IPv6 AAAA解析，防止双协议绕过
-||juzijinke.com^$dnstype=A
-||juzijinke.com^$dnstype=AAAA
-||juzishuke.com^$dnstype=A
-||juzishuke.com^$dnstype=AAAA
-! ========== APP接口、商城子域名兜底 ==========
-||api.juzijinke.com^
-||mall.juzijinke.com^
-||static.juzijinke.com^
-||track.juzijinke.com^
-! ========== 配套网贷广告/推送/催收追踪域名 ==========
-||push.juzidata.com^
-||ad.juziloan.com^
-||stat.juzitrack.com^
-||loan-track.juzishuke.com^
-! 网贷营销短信、推送追踪
-||track.loan-ad.cn^
-||push.loan-stat.com^
-||ad.loansdk.com^
-!=============================================
-! 违规高炮：桔子数科全套（宜口袋/桔多多/桔小花）
-!=============================================
 ||juzifenqi.com^
 ||bestfenqi.com^
-!=============================================
-! 网贷通用广告、催收、追踪、短信跳转兜底
-!=============================================
-||loan-ad.cn^
-||ad-loan.com^
-||loan-advert.com^
-||loan-track.com^
-||loan-stat.com^
-||loantrack.cn^
-||shturl.cc^
+||juzidata.com^
+! ========== 网贷推广短链 / 广告追踪（通用兜底） ==========
 ||loanlink.cn^
-!=============================================
-! 第三方推送SDK（拦截APP推送广告）
-!=============================================
-||push.jiguang.cn^
-||tracking.umeng.com^
+||loansdk.com^
+! ========== 网贷推送 / 埋点 SDK ==========
+! ========== 网贷站实测：广告投放 / 追踪（页面请求实录） ==========
+! xbgbzz / a0008a / ayhnl / y1k7u 为同一套「3s_web_detect」广告落地系统，网贷站大量调用
+||xbgbzz.com^
+||a0008a.com^
+||ayhnl.com^
+||y1k7u.com^
+! 广告落地域名存活探测（domain_status）
+||qjkzldkj2378.com^
+||zjkxhc7639.com^
+||cuiqowj87687.com^
+||jkcjol27893.com^
+||nkjnvk73290.com^
+! 广告联盟 / 投放追踪
+||agrantsem.com^
+||agrant.cn^
+||mediav.com^
+||cm.g.doubleclick.net^
+! ========== 网贷站实测：埋点统计 / 查询导流 ==========
+||dn-growing.qbox.me^
+||js.ptengine.cn^
+||collect.ptengine.cn^
+||sadata.yixin.com^
+||program.xinchacha.com^
+! ========== 51 信用卡系（网贷 + 账单代管） ==========
+||u51.com^
+||51zhangdan.com^
+! ========== 补充：主流平台与网贷资讯 ==========
+||rong360.com^
+||51credit.com^
+||51rp.com^
+||p2peye.com^
+||rongzi.com^
+||9fgroup.com^
+||9fbank.com^
+! ===== 网贷站实测：广告投放 / 追踪 =====
+||shturl.cc/^
+||a0008a.com^
+||shturl.cc/KeLGxh^
+||zjkxhc7639.com^
+||cuiqowj87687.com^
+||jkcjol27893.com^
+||nkjnvk73290.com^
+||agrantsem.com^
+||agrant.cn^
+||mediav.com^
+||cm.g.doubleclick.net^
+! ===== 网贷站实测：埋点统计 / 查询导流 =====
+||dn-growing.qbox.me^
+||js.ptengine.cn^
+||collect.ptengine.cn^
+||sadata.yixin.com^
+||program.xinchacha.com^
+! ===== 51 信用卡系 =====
+||u51.com^
+||51zhangdan.com^
+
 
 #18+不良网站
 
 ||i1.go2yd.com^
-||022022.cc^
 ||tb6999.com^
 ||256kpdz.com^
-huanle739.cc^$important
 ||3.se2208hu.cc^$important
-||7600mqsv.njoomsj4.top^$important
-||kd2bchz.qinall.com^$important
 ||m1e3hifb.wbzr100.com^$important
-||kd2bchz.qinall.com.bplslb.com^$important
-||m1e3hifb.wbzr100.com.eo.dnse3.com^$important
 ||yrdgycacwd18.com^$important
 ||jsppfqzqv.mcapxr.cn^$important
 ||hcdnw123.vip.foreign.cdnhwcibv122.com^$important
 ||cdppdgwrq.mcapxr.cn^$important
 ||6hqp8y5w.idtad523.top^$important
 ||gbe29fb.cdn.zjedge.xopo11ek.com^$important
-||8e7c7ik.anhuiyo.com^$important
 ||s1dxptru.boey2012.com^$important
-||8e7c7ik.anhuiyo.com.bplslb.com^$important
-||s1dxptru.boey2012.com.eo.dnse3.com^$important
-||bijenpogfidrrg.com^$important
-||tgoy162.top^$important
-||ufnzvmf-ef5.mt6pu515vhdg.com^$important
 ||k3l.cn^
 ||vip.k3l.cn^
-||vip.7j0.cn^
-||szaction.cc^
-||jtu24k.aoqinglv.cn^
-||i.laifupal.com^
 ||hnr.scjpqut.cn^
-||hnr.wsacjdg.cn^
-||hvr.tjkfcnn.cn^
-||*.b5gvpk5.com^
 ||yijuzhan.com^
 ||jgggip.gggipl.com^
-||i.xicairencs.cn^
-||cnwimk.xn--mnqs5g04o2ng.com^
 ||xn--*.x1abo.com^
 ||91ymdl.site^
-||dnl382.com^
-||hlb-*.cn-hongkong.hlb.sgmor.club^
-||uuumml.cn^
-||kuaibo.52qqmxd.com^
-||cover.afuyer.com^
 ||cdn-fusion.imgcdn.store^
 ||imgpublic.ycomesc.live^
 ||image.linrol.cn^
@@ -1854,57 +1753,40 @@ huanle739.cc^$important
 ||tyc20202.com^
 ||o.fwmdafm.cn^
 ||www.b0fe2304c355.com^
-||sdk.nouzhu.cn^
 ||d.rzskdw.cn^
-||open.lalanuz.cn^
 ||fpbbdx2.bmcx.com^
 ||fpbbdx1.bmcx.com^
 ||www.inb967.com^
 ||maomixiaoshuo.com^
 ||novel.2634273f48e9.com^
 ||w7k.cn^
-||instv1929.com^
 ||lmiztedlywkm.freshmh.top^
-||nbwkd.wmqtrj.songhan.top^
 ||www.zubo1139.com^
 ||www.zb757.cc^
-||wslax2.com^
 ||info4.video.qq.com^
-||ljyy846.xyz^
-||ht33ii.xyz^
 ||www.17c710.com^
 ||ieor.2290059.xyz^
 ||zmzzfsdfdslk333.com^
-||xb1.tanan119.com^
 ||stlib.qbb6.com^
 ||04101115zzqzzq.metalnews.cn^
 ||0i.metalnews.cn^
 ||www.metalnews.cn^
 ||www.azhibo.com^
 ||azhibo.com^
-||now.3g.cn^
-||d5vegqovvvewn.cloudfront.net^
-||qt62q.top^
-||35072.net^
 ||l.playlustofus.com^
 ||cse1.cc^
-||mswd00602.xz.ajshs.cn^
-||ja20602jat.ajshs.cn^
-||qt73q.top^
 ||a1.xn--w9qw2i396a4i5a.xn--fiqs8s^
 ||ts1701801159.xn--w9qw2i396a4i5a.xn--fiqs8s^
 ||yes.cnmjcn.net^
 ||m.cnmjcn.com^
 ||4h9cqt4acsaw-1318638261.cos.ap-chengdu.myqcloud.com^
 ||tkodoczxfrie.yuchengxinxia.xyz^
-||vvv.dingouqc.com^
 ||jipinluoshendec1314.fendou888.top^
 ||shuixianry.oss-cn-shenzhen.aliyuncs.com^
 ||tr.aoxinshangmao.xyz^
 ||b05.asia-sdbq.com^
 ||cdn.lcali.panweiqiangcc1.cn^
 ||gwgp-mfx29upvtet.n.bdcloudapi.com^
-||aixiumeiwusf911.cdty.org.cn^
 ||l3hidpw44bvj-1321608654.cos.ap-chengdu.myqcloud.com^
 ||sdksdk.renrenjihua.com^
 ||luodiye6666.oss-cn-hongkong.aliyuncs.com^
@@ -1915,12 +1797,9 @@ huanle739.cc^$important
 ||www.17c122.com^
 ||b8.xn--w9qw2i396a4i5a.xn--fiqs8s^
 ||ts1701867796.xn--w9qw2i396a4i5a.xn--fiqs8s^
-||mn.dzigj.com^
-||d29fxzg1mat9ex.cloudfront.net^
 ||273343.com^
 ||cherrytale.ero-labs.website^
 ||arkrecode.ero-labs.website^
-||down.sq1005.cn^
 ||instv736.com^
 ||ebyrhh-gf.185118788368.cos.ap-o.freespace.top^
 ||yh.49666664.com^
@@ -1932,179 +1811,238 @@ huanle739.cc^$important
 ||assets.salesmartly.com^
 ||live5.socket.tw^
 ||live13.socket.tw^
-||lmltapi.socket.tw^
-||lmlt.socket.tw^
 ||live28.socket.tw^
 ||amxcsxj.pl.haohaohao17.xyz^
 ||amxpj.pl.haohaohao17.xyz^
 ||t91215.xyz^
-||t91772.xyz^
-||api.cgyx.tv^
 ||c13.xn--gor54rzzhjt7b.xn--fiqs8s^
 ||ts1703360599.xn--gor54rzzhjt7b.xn--fiqs8s^
-||d3fulrozqmnmsg.cloudfront.net^
-||d3fulrozqmnmsg.cloudfront.net^
 ||ts1703360599.xn--vhqt2hvuhr1h113abiq.xn--fiqs8s^
 ||a13.xn--vhqt2hvuhr1h113abiq.xn--fiqs8s^
-||mqwe01w.xyz^
-||di9tms72wgbs.zpoejv.top^
 ||qps.000aaap2023.com^
 ||668in.vip^
 ||xrhf.taimei-t546.vip^
 ||xrhf.taimei-t336.vip^
 ||118.pkvgbk.com^
-||facai103.vqoorz.cn^
 ||cp.758758.xyz^
-||gd102.rdcyr.cn^
-||xd0411.xdt.usqiryn.cn^
-||5h3s.live^
 ||v6awsnf8ejjjsefh.sjucaie2.top^
-||8f1s.mm51-tneb1555.cc^
 ||r82tmbfb7qgeawsf.oz8xhen.top^
-||jishu.zxmx.net^
-||js.spfccc.com^
 ||s2rkge.vmgikpw.com^
 ||pvam2e.zxtld.com^
 ||df101.drbdlx.cn^
 ||cdn.uaa010.com^
-||lulu.sqznt.cn^
-||yj103.llroax.cn^
-||xfacai103.wuuorz.cn^
-||xjlwz.eplwgq.cn^
 ||9dg6a.xyz^
 ||k5567.vip^
-||jx102.bldmx.cn^
 ||kwc.kbuu217.cc^
-||as69d5.ailianna.cn^
-||st1744302312.jdjdfwc.cn^
-||24511.nianlia.com^
-||xlmwp.zxhychina.com^
-||yqs66.82098999.com^
-||bali351.leeuvl.cn^
-||wyd628.pevdwb.cn^
-||hzdh1114.izeokt.cn^
-||n3fy6kdi.goukaize.top^
 ||ssasa.dvclw.cn^
-||fttiw.bvcmsw.cn^
 ||bw102.gtrztm.cn^
 ||ky308989.vip^
-||lt.shuinn7.top^
-||bl100.tcahto.cn^
 ||jsz6666.dhgycl.cn^
 ||e5m2gp.sujev.cn^
-||df101.gqtbt.cn^
-||ksss3482.ppdzl.cn^
-||tp4sul.jwzd.com.cn^
-||jwhk.hfbqet.cn^
-||p.rzlp.xyz^
 ||image2.printstation8.com^
-||495qp188.com^
 ||www.ivjkkq.xyz^
-||serty.ktllbb.com^
-||zz101.ufueng.cn^
-||1hkv85.gdxlks.cn^
-||jihq.mm51-tbsg1542.cc^
-||st131657.syxiangguang.com^
-||8b7txop.scbt.asia^
 ||m.bqg16.cc^
 ||df101.mpsysd.cn^
 ||www.xhsrt47.vip^
-||mt131840.aishanglight.com^
-||yj101.nkfkm.cn^
-||cqmf.mm51-tknm1582.vip^
 ||dme.lchzwz.com^
 ||nf2y.yt-twbg1523.vip^
-||axcs.ashcnq.cn^
-||facai102.sezkkb.cn^
 ||177638.com^
-||df101.qckkz.cn^
 ||ffderir64.yk11eakg20pm01.com^
 ||cdn.004999.xyz^
 ||tlmlt.yuwenxuexizazhi.com^
 ||20.qcsxjvc.cn^
-||ccs.cdocker401.com^
-||bbggg1119.zdqa3.com^
-||ylmlt.nyaifusheng.com^
-||izicai.xyz^
 ||n528m1.tyromn.com^
-||g7h69h29cx.com^
 ||m3hual.89doc.com^
-||jz.hgke8.cn^
 ||wbqrfwlwri6.com^
-||www.kp12a.top^
 ||123.tk029.click^
-||bela23.pgznt.cn^
 ||www.ppqqzkn.com^
 ||705jte32.ch3hugifdos.com^
 ||www.deifei.com^
 ||kk1747432032.sadott.cn^
-||wrx.lesson99.com^
-||cfcffnhqqaibabwt.ber3.xyz^
-||6w3tqs.lppfkj.com^
 ||ts1706351603.inlbsid.cn^
 ||fk.kksp004.top^
 ||apk2.jingpengpeixun.xyz^
-||m5asa4.xianxin.cc^
 ||www.xhsrt594.vip^
-||dfstt5031.ayhnb.cn^
-||bw102.frqzio.cn^
 ||jcen.avdog-t0065.vip^
 ||ebb22.922-992.icu^
-||ysh103.qgphj.cn^
 ||tw.juyu.app^
-||kk1744234844.bpmzabw.cn^
 ||zbgptdfwpt7.xyz^
-||ss1744406792.jdjdjdc.cn^
-||2217ccs.cdocker402.com^
-||3939.mvktvm.cn^
-||ikhwh4456djsjfdfa.mbhkgit.com^
 ||moka113.jdjdodd.cn^
-||df101.fyshvb.cn^
-||facai103.asefc.cn^
 ||ggeu.ditiehunlian.com^
 ||1yze.taimei-t373.vip^
 ||www.xhszd68.vip^
 ||mc.bwaa011.top^
-||eeerr1119.zucow.com^
-||xh990214c.llpstudy.top^
-||2024111518.xiaoyaoge25.top^
 ||22wap.jiezibook.cn^
-||yt1117.yotnqh.cn^
 ||ciwztm.memto18908.cc^
 ||www.xhszd110.vip^
 ||mofjgesm.memti79268.cc^
 ||www.xhsrt588.vip^
 ||www.qygvip410.com^
 ||ysh105.zqtnm.cn^
-||da5.adfsda005.xyz^
-||kk2417456.pgszp.cn^
 ||www.fi11aa198.com^
 ||www.lqsx.net^
 ||p3.web3cdn.cn^
+! ===== 博彩弹窗 / 注册落地页（实测带 i_code 推广码） =====
+||pdaeha.vip^
+||shturl.cc/^
+||tvnhe5.vip^
+||so6ttl.vip^
+||ky77572373.vip^
+||yy1050.com^
+||zbty872.com^
+||yun670.vip^
+||yun671.vip^
+||yun672.vip^
+||yun673.vip^
+||5rt9osz.cc^
+||ffbzp2r.cc^
+||80pflxo.cc^
+||headlinelogic.com^
+||shturl.cc/xEQ^
+||xtqbbtv.cm^
+||shturl.cc/EewR0ruNFnj1XoqN5KxV0^
+||aiyouxi.io^
+||shturl.cc/37Vl^
+||shturl.cc/mMmy^
+||shturl.cc/x^
+||shturl.cc/Mp^
+||kaiyunwc.net^
+! ===== 广告横幅图床（gif 素材） =====
+||img123.ybjmjcwmqz.com^
+||shturl.cc/nJLU8de0Qk^
+! ===== 广告/推广跳转脚本 =====
+||thebestta.net^
+! ===== 导航 / 推广站群（页面广告位，可按需删） =====
+||825tl.com^
+||88tl.top^
+||889xyx.top^
+||77777tl.store^
+||60000000.icu^
+||gkk.aaocc.cn^
+||lj36666.shop^
+||lj76669.icu^
+||www.053tl.com^
+||www.151236.top^
+||www.18tlsd.com^
+||www.857tl.com^
+||www.868tlcom.cn^
+||www.92tl.top^
+||www.99521tl.top^
+||www.99tl.lol^
+||www.bltl.top^
+||www.dadaotl.xyz^
+||www.ddyzcm.sbs^
+||www.lj1717.top^
+||www.shanhe99.cn^
+||www.ssgltl.cn^
+||www.tl99.top^
+||www.tlbbtools.xyz^
+||www.wantl.xyz^
+||ygs.txootd.cn^
+||999kk.site^
+||bwcx.space^
+||ninedx.com.cn^
+! ===== 统计与追踪 =====
+||51.la^
+||v1.cnzz.com^
+||hm.baidu.com^
+||happy-data.net^
+||api.72.chat^
+||shturl.cc/Z6^
+||connect.facebook.net^
+||pagead2.googlesyndication.com^
+||googleads.g.doubleclick.net^
+||www.googletagmanager.com^
+||www.google-analytics.com^
+||cmp.gatekeeperconsent.com^
+||static.cloudflareinsights.com^
+! ========== 通用：广告事件上报 / 统计接口（多站共用，实测命中） ==========
+||api-dc-prod-008.cyou^
+||api-dc2-prod-02.cyou^
+||api-dc2-prod-08.cyou^
+||aizhantj.com^
+||spst2.com^
+||sstatic1.histats.com^
+||umami-s2.mdjpxw.com^
+! ========== 通用：广告脚本 / 广告位 ==========
+||ckad.space^
+||da.dalifacai.com^
+||ddd.dalifacai.top^
+||sjmxxwyvg.cc^
+||0v2zng-t1t1.icu^
+! ========== 444.222481.xyz：广告图床（横幅动图，44 个素材域名） ==========
+||aws.12img814500.com^
+||txdy.vsamhos.com^
+||txdy.mczsok.com^
+||w33pp9.cdn.haobanrb.com^
+||lop3399.g0wm88.com^
+||hr30st.hbtrwl.com^
+||www.n1dw5gbc.com^
+||www.w65jeq9d.com^
+||88w.bgbfds.com^
+||knsioha.wtumcbbs.space^
+||www.vm2rpw9h.com^
+||lwdoascskcscs.gmh.ink^
+||kisuiy.suhe.ink^
+||ksinhgyaisn.xdai.site^
+||www.z6tq85dv.com^
+||cdn.hpthpt.com^
+||like33.maodunqb.com^
+||opt5588.nvqiucq.com^
+||76258888.com^
+||111.cc95tt08.top^
+||wb65.7378cy98.com^
+||ht59ct6.cosdeal.top^
+||y8g6.myxuanxuan.com^
+||6y8j.sspic.net^
+||1902.cp8-tz.hophdrill.com^
+||627q00.com^
+||uionmvewqtpalsh.cc^
+||onekeypro1.academy^
+||jhgfdsaqpwoeiru.cc^
+||gzmxncbkvleidhg.cc^
+||hfgzmxncbkvleid.cc^
+||multisigx1.academy^
+||7uj0iv.com^
+||1milgj.com^
+||7vwsf4.com^
+||0q0lpa.com^
+||dlsojb.cn^
+||7w5rs.cn^
+||d18wfmxtvthwf6.cloudfront.net^
+! ========== sdp.685562.xyz：广告图床 ==========
+||ksnia.jincheng-bio.com^
+||ryzb20250527img.com^
+||ksnias.duannianc3.com^
+||ksnhisw.moyangxiangshop.com^
+||ynhskc.yishenwenhua.xyz^
+||keystonex3.academy^
+||trezorsafe.academy^
+! ========== 说明 ==========
+! 36.je、pic.fast-cdn1.com、pic.vojggi.cn、pic.ksfwni.cn、pic.mmgbaa.cn、img.uyjthen.com、img.tphsck.com 为正文图/缩略图，已确认不拦
+! ========== 通用追踪（可按需保留，关掉此段不影响上面拦截） ==========
+||mc.yandex.ru^
+||www.googletagmanager.com^
+||www.google-analytics.com^
+||stats.g.doubleclick.net^
+||static.cloudflareinsights.com^
 
 #传奇广告
 ||zzztl.com^
 ||www.zzztl.com^
-||199tl.com^
-||www.199tl.com^
 ||510tl.com^
 ||www.510tl.com^
 ||567tl.com^
 ||www.567tl.com^
 ||678tl.com^
 ||www.678tl.com^
-||77tl.com^
-||www.77tl.com^
-||haotl.com^
-||www.haotl.com^
 ||www.98tl.com^
 ||98tl.com^
-||www.186tl.com^
-||186tl.com^
 ||www.vvvtl.com^
 ||vvvtl.com^
 ||www.665tl.com^
 ||665tl.com^
+
 
 #酷安
 ||api2.coolapk.com/v6/feed/detail$replace=/"include_goods_ids":\[.*?]\,"include_goods":\[.*?]\,/ /
@@ -2150,7 +2088,6 @@ www.itdog.cn##.rounded-lg
 ||click*forhz.adsmogo.com^
 ||ad.sohu.com^
 ||adx.xiaodutv.com^
-||adx-static.ksosoft.com^
 ||e.duomeng.org^
 ||guomob.com^
 ||ads.static.madserving.com^
@@ -2185,32 +2122,23 @@ www.itdog.cn##.rounded-lg
 ||660pxbm.top^
 ||6nxdfc.top^
 ||8122888tp.com^
-||87367.xyz^
 ||9129666tp.com^
-||91pions.com^
-||91polkmj.com^
 ||battlekun.com^
 ||bcydy.com^
 ||dy44.live^
-||dysohvv.com^
 ||fun.360.cn^
 ||hza01.com^
-||jfm522.com^
 ||jlpckj.com^
 ||kn-wk-2.cc^
 ||naaifood.cn^
-||nkadc.xyz^
 ||ns01.fyi^
 ||ptfxh.com^
 ||qisaoba.com^
 ||qjnbdgcfax.com^
-||qp89pj.com^
 ||readfar.com^
 ||shsunedu.com^
-||tanju.vip^
 ||tczyt8.cn^
 ||v871.cc^
-||wxebdv2te.vip^
 ||xygj.cc^
 ||y8rb4.com^
 ||yikanghuitang.cn^
@@ -2305,11 +2233,8 @@ www.itdog.cn##.rounded-lg
 ||zt.gifshow.com^
 ||badjs.weixinbridge.com^
 ||c.sayhi.360.cn^
-||adash.man.aliyuncs.com^
 ||ad.xmmnsl.com^
 ||msg.qy.net^
-||datacollector-drcn.dt.dbankcloud.cn^
-||datacollector-drcn.dt.hicloud.com^
 ||pig.pupuapi.com^
 ||ad.oceanengine.com^
 ||ads.tiktok.com^
@@ -2564,9 +2489,6 @@ www.itdog.cn##.rounded-lg
 
 # [视频客户端过滤器]
 ||ipinfo.io^
-||pow.wandx5.cn^
-||qw.wandx5.cn^
-||jibh.zhangxy2.cn^
 ||picgg.idti.cn^
 ||ad-sdk-config.youdao.com^
 ||ad.cyapi.cn^
@@ -2606,7 +2528,6 @@ www.itdog.cn##.rounded-lg
 ||sv-video.play.aiseet.atianqi.com^
 ||chn-feedback.adsrvr.cn^
 ||ssp.1rtb.com^
-||metrics-collector.xaidc.com^
 ||mediaad.tadu.com^
 ||goblin.hupu.com^
 ||advert.tadu.com^
@@ -2643,7 +2564,6 @@ www.itdog.cn##.rounded-lg
 #熊猫小说
 ||a-qmad.qimao.com^
 #笔趣阁网页广告
-||bcnsport.us^
 #书旗
 ||api.th.wanzjhb.com^
 ||opehs.tanx.com^
@@ -2680,15 +2600,12 @@ www.itdog.cn##.rounded-lg
 ||beacon-api.aliyuncs.com^
 ||adsoptimal.com^
 ||adversaldisplay.com^
-||affiliates.minglematch.com^
 ||adasiatagmanager.appspot.com^
 ||anian1.weebly.com^
 ||688mob.com^
 ||analytics.libertymutual.com.edgekey.net^
 ||adsrv.lua.pl^
-||amynx.com^
 ||api.userstyles.org^
-||a.dxzy163.com^
 ||app.pyypl.io^
 ||adoptimize.info^
 ||a8lp-tebiki.e-sogi.com^
@@ -2705,7 +2622,6 @@ www.itdog.cn##.rounded-lg
 ||a8.creativevillage.ne.jp^
 ||7067.top^
 ||adstage-analytics.herokuapp.com^
-||app.fairparkdallas.com^
 ||app.okstate.com^
 ||2e7zgbpky6h.chinese.freecodecamp.org^
 ||advserver.cgv.vn^
@@ -2862,6 +2778,30 @@ www.itdog.cn##.rounded-lg
 ||ads-api-o.api.leiniao.com^
 ||sensors-log.dongqiudi.com^
 ||urchin.com^
+||adcdn*.tencentmusic.com^
+||*-ad.sm.cn^
+||*-ad.video.yximgs.com^
+||*-ad.wtzw.com^
+||*-be-pack-sign.pglstatp-toutiao.com^
+||*.inkuai.com^
+||*.zztfly.com^
+||*.uyunad.com^
+||*.beacon.com^
+||*.yingt.asia^
+||*.gdt.qq.com^
+||*.zhiyan.tencent-cloud.net^
+||broker.tips2.gz.tencent.com^
+||*.mmstat.com^
+||*.ugsdk.cn^
+||*.markiapp.com^
+||*.qtaeixd.com^
+||*.siomxity.com^
+||*novelapp.fqnovelvod.com^
+||*.pangolin-sdk-toutiao.com^
+||*.pangolin-sdk-toutiao-b.com^
+||*.pangolin-sdk-toutiao1.com^
+||*item.ecombdimg.com^
+||*ad-sign.byteimg.com^
 ! Huxiu | 虎嗅
 ||ad-sdk.huxiu.com^
 ||api-ad-product.huxiu.com^
@@ -2980,7 +2920,6 @@ www.itdog.cn##.rounded-lg
 !Social Trackers
 ||ads-dev.pinterest.com^
 ||widgets.pinterest.com^
-||qq.guansenff.cn^
 !
 # 拦截广告布局接口
 ! 均为视频网站、小说网站、漫画网站抓取
@@ -3020,11 +2959,9 @@ www.itdog.cn##.rounded-lg
 ||cmws.iad.apple.com^
 ||cs.iadsdk.apple.com^
 ||display-apps-ui.iad.apple.com^
-||https-apple.com^
 ||iad.apple.com^
 ||iadfeed.iad.apple.com^
 ||iadsdk.apple.com^
-||iadworkbench-soak.iad.apple.com^
 ||news.iadsdk.apple.com^
 ||notes-analytics-events.apple.com^
 ||securemetrics.apple.com^
@@ -3037,7 +2974,6 @@ www.itdog.cn##.rounded-lg
 ||ut.iadsdk.apple.com^
 ||weather-analytics-events.apple.com^
 ||p66-ad.adkwai.com^
-||openlog.cashcatads.com^
 ||analytics.woozooo.com^
 ||sis-ipv6.jpush.cn^
 ||status-ipv6.jpush.cn^
@@ -3070,9 +3006,6 @@ www.itdog.cn##.rounded-lg
 #阅友去广告
 ||ads.reader.yueyouxs.com^
 #人人视频
-||avapp.calvapib.me^
-||avapp.calvapic.me^
-||avapp.calvapid.me^
 ||cloudconf.fengkongcloud.com^
 ||adashxgc.ut.taobao.com^
 ||www.qchannel01.cn^
@@ -3093,9 +3026,7 @@ www.itdog.cn##.rounded-lg
 ||*.04kai.org^
 ||*.rhjdc.com^
 ||*.kbddftp.cn^
-||frt041202.045189.cc^
 ||kowuie.sydneypass.info^
-||yu041202.982051.cc^
 ||*.searesource.top^
 ||*.guanaibao.com^
 ||*.xiangde.top^
@@ -3129,7 +3060,6 @@ www.itdog.cn##.rounded-lg
 ! --- Media.net
 ||static.media.net^
 ||media.net^
-||adservetx.media.net^
 !========= Analytics ==========
 ! --- Google Analytics
 ||analytics.google.com^
@@ -3143,7 +3073,6 @@ www.itdog.cn##.rounded-lg
 ||script.hotjar.com^
 ||surveys.hotjar.com^
 ||careers.hotjar.com^
-||events.hotjar.io^
 ! --- MouseFlow
 ||mouseflow.com^
 ||cdn.mouseflow.com^

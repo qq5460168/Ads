@@ -6377,6 +6377,7 @@
 0.0.0.0 zymo.mps.weibo.com
 0.0.0.0 zz.bdstatic.com
 ||0i0i0i0.com^
+||60000000.icu^
 ||api.0.0.0.0.cn^
 ||c.0.0.0.0.cn^
 ||dvx-android.0.0.0.0.cn^
