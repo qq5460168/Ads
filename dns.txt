@@ -19400,7 +19400,6 @@
 ||api.loadcrate.icu^
 ||api.luckyorange.com^
 ||api.mediation.amberweather.com^
-||api.megvii.com^
 ||api.melonity.gg^
 ||api.metrike.com^
 ||api.miguvideo.com^
@@ -92871,7 +92870,6 @@
 ||passivealexis.com^
 ||passivecollaboratefrontier.com^
 ||passport-log.youku.com^
-||passport.kuaishou.com^
 ||passtechusa.com^
 ||passwordrecovery.cn^
 ||passwordslayoutvest.com^
@@ -126992,7 +126990,6 @@
 ||tractorspeiled.cyou^
 ||tracyspb.com^
 ||tradbypass.com^
-||trade.taobao.com^
 ||tradeadexchange.com^
 ||tradeccl.com^
 ||tradertimerz.media^
