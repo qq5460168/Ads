@@ -1854,6 +1854,7 @@
 @@||mms.pinduoduo.com^
 @@||mmsns.qpic.cn^
 @@||mmstat.com^
+@@||mo.baidu.com^
 @@||mob.163.com^
 @@||moba.163.com^
 @@||mobappconfig.securities.eastmoney.com^
