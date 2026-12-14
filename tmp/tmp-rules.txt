@@ -9978,17 +9978,18 @@
 13.226.198.225 thetvdb.com
 13.226.254.58 image.tmdb.org
 133.237.176.198 hb.afl.rakuten.co.jp
+140.248.129.194               github.global.ssl.fastly.net
 140.82.112.18 github.community
+140.82.112.21                 central.github.com
+140.82.112.21                 education.github.com
+140.82.112.22                 collector.github.com
+140.82.112.25                 alive.github.com
 140.82.112.25 live.github.com
-140.82.113.17                 github.community
+140.82.113.18                 github.community
 140.82.113.21 collector.github.com
-140.82.113.22                 education.github.com
-140.82.113.26                 alive.github.com
 140.82.113.26                 live.github.com
 140.82.113.26 alive.github.com
 140.82.114.21                 api.individual.githubcopilot.com
-140.82.114.21                 central.github.com
-140.82.114.21                 collector.github.com
 142.250.107.188 alt6-mtalk.google.com #US
 142.250.115.188     alt6-mtalk.google.com
 142.250.115.188 alt7-mtalk.google.com #US
@@ -10003,14 +10004,14 @@
 142.251.127.188 alt5-mtalk.google.com #JP
 142.251.170.188 alt1-mtalk.google.com #TW
 142.251.8.188 alt6-mtalk.google.com
-146.75.45.194                 github.global.ssl.fastly.net
 146.75.48.133 media.githubusercontent.com
 146.75.48.133 objects.githubusercontent.com
 146.75.48.133 raw.githubusercontent.com
 146.75.48.133 release-assets.githubusercontent.com
-150.171.110.107               vscode.dev
+150.171.110.101               vscode.dev
 151.101.76.133 raw.github.com
-16.182.70.202                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.229.20                  github-com.s3.amazonaws.com
+16.182.68.146                 github-production-repository-file-5c1aeb.s3.amazonaws.com
 163.com##.freeVip
 163.com##.js-open-app
 173.194.202.188     alt4-mtalk.google.com
@@ -10024,6 +10025,23 @@
 183.136.207.132 ultimateota.d.miui.com
 184.85.65.125 steamcommunity.com
 184.85.65.125 www.steamcommunity.com
+185.199.109.133               avatars.githubusercontent.com
+185.199.109.133               avatars0.githubusercontent.com
+185.199.109.133               avatars1.githubusercontent.com
+185.199.109.133               avatars2.githubusercontent.com
+185.199.109.133               avatars3.githubusercontent.com
+185.199.109.133               avatars4.githubusercontent.com
+185.199.109.133               avatars5.githubusercontent.com
+185.199.109.133               camo.githubusercontent.com
+185.199.109.133               cloud.githubusercontent.com
+185.199.109.133               desktop.githubusercontent.com
+185.199.109.133               favicons.githubusercontent.com
+185.199.109.133               github.map.fastly.net
+185.199.109.133               media.githubusercontent.com
+185.199.109.133               objects.githubusercontent.com
+185.199.109.133               private-user-images.githubusercontent.com
+185.199.109.133               raw.githubusercontent.com
+185.199.109.133               user-images.githubusercontent.com
 185.199.110.133 avatars.githubusercontent.com
 185.199.110.133 avatars0.githubusercontent.com
 185.199.110.133 avatars1.githubusercontent.com
@@ -10037,31 +10055,14 @@
 185.199.110.133 github.io
 185.199.110.133 objects.githubusercontent.com
 185.199.110.133 user-images.githubusercontent.com
-185.199.110.153               github.io
-185.199.110.153               githubstatus.com
 185.199.110.153 githubstatus.com
 185.199.110.153 topjohnwu.github.io
 185.199.110.154 docs.github.com
 185.199.110.154 github.githubassets.com  #网页排版
 185.199.110.215               github.githubassets.com
 185.199.111.105               github.blog
-185.199.111.133               avatars.githubusercontent.com
-185.199.111.133               avatars0.githubusercontent.com
-185.199.111.133               avatars1.githubusercontent.com
-185.199.111.133               avatars2.githubusercontent.com
-185.199.111.133               avatars3.githubusercontent.com
-185.199.111.133               avatars4.githubusercontent.com
-185.199.111.133               avatars5.githubusercontent.com
-185.199.111.133               camo.githubusercontent.com
-185.199.111.133               cloud.githubusercontent.com
-185.199.111.133               desktop.githubusercontent.com
-185.199.111.133               favicons.githubusercontent.com
-185.199.111.133               github.map.fastly.net
-185.199.111.133               media.githubusercontent.com
-185.199.111.133               objects.githubusercontent.com
-185.199.111.133               private-user-images.githubusercontent.com
-185.199.111.133               raw.githubusercontent.com
-185.199.111.133               user-images.githubusercontent.com
+185.199.111.153               github.io
+185.199.111.153               githubstatus.com
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##.bot-per-context
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='album_related'],[data-group^='all_bottom']
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='photo_center_']
@@ -10077,10 +10078,10 @@
 20.200.245.245 api.github.com
 20.200.245.247 gist.github.co
 20.200.245.247 github.com
-20.205.243.166                gist.github.com
 20.205.243.168                api.github.com
 20.43.185.14 github.dev
 20.6.7.16                     codeload.github.com
+20.6.7.17                     github.com
 208.80.154.224 zh.wikipedia.org
 216.239.32.40 translate-pa.googleapis.com
 216.239.32.40 translate.google.com
@@ -10116,13 +10117,12 @@
 47.102.115.14 translate.googleapis.com
 47.246.37.220 bigota.d.miui.com
 47.246.37.220 hugeota.d.miui.com
-52.216.57.250                 github-cloud.s3.amazonaws.com
-52.217.136.58                 github-com.s3.amazonaws.com
-52.217.223.58                 github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.73.88                  github-production-user-asset-6210df.s3.amazonaws.com
+52.217.167.170                github-production-user-asset-6210df.s3.amazonaws.com
+52.217.233.50                 github-cloud.s3.amazonaws.com
 52movieba.com,acglala.me,acglala.net,awaker.cn,bimiacg4.net,bimiacg5.net,ccav1.com,cdsoso.me,cgown.com,cn163.net,comicat.org,cosersuki.org,dzbhdm.net,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmoe11.net,idanmu.ee,ifenpaidy.com,jitapu.com,jitashe.org,jiyingw.vip,kelatv.com,kisssub.org,languang.co,llss.bz,mtrend.cn,mydrivers.com,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com,xxshe.info,xxshe.xyz##a[href*=".taobao.com"]
 54.192.73.28 image.tmdb.org
-57.155.223.240                github.com
+54.231.135.250                github-production-release-asset-2e65be.s3.amazonaws.com
+57.155.223.240                gist.github.com
 5dm.app##[src*="sinaimg.cn"]
 64.233.171.188      alt3-mtalk.google.com
 64.233.188.188 mtalk.google.com
@@ -10269,6 +10269,7 @@
 @@||7x24s.com^
 @@||91haoka.cn^
 @@||96956.com.cn^
+@@||9fbank.com^
 @@||a.9game.cn^
 @@||a.game.163.com^
 @@||a.video.qq.com^
@@ -10332,6 +10333,7 @@
 @@||ad.doubleclick.net^
 @@||ad.mcloud.139.com^
 @@||adash-emas.cn-hangzhou.aliyuncs.com^
+@@||adebis.shinseibank.com^
 @@||adidasapp.api.adidas.com.cn^
 @@||admin-oss-xlvip.a.88cdn.com^
 @@||adnmb3.com^
@@ -10341,6 +10343,7 @@
 @@||adv.sec.miui.com^
 @@||aegis.qq.com^
 @@||afdian.com^
+@@||agility.citizensbank.com^
 @@||ai-cdn.duba.net^
 @@||aider-res.meizu.com^
 @@||aider.meizu.com^
@@ -10364,6 +10367,7 @@
 @@||alist.wavee.cn^
 @@||alistgo.com^
 @@||aliyuncs.com/*.png
+@@||alpha.go.levelbank.com^
 @@||alps.51y5.net^
 @@||als.baidu.com^
 @@||amdc.m.taobao.com^
@@ -10497,13 +10501,21 @@
 @@||app.bilibili.com^
 @@||app.biligame.com^
 @@||app.chat.xiaomi.net^
+@@||app.commercialbank.53.com^
+@@||app.commercialbanknews.53.com^
+@@||app.go.bankintelligence.fiserv.com^
+@@||app.governmentbanking.53.com^
+@@||app.healthcarebanking.53.com^
 @@||app.home.360.cn^
 @@||app.huabao.360.cn^
+@@||app.link.livibank.com^
 @@||app.market.xiaomi.com^
+@@||app.merchant.bankofamerica.com^
 @@||app.mi.com^
 @@||app.toutiao.com^
 @@||app.xiaomi.com^
 @@||app.zhuanzhuan.com^
+@@||app.zmail.zionsbank.com^
 @@||appcenter.ms^
 @@||appcfg.v.qq.com^
 @@||appcloud.zhihu.com^
@@ -10543,6 +10555,10 @@
 @@||assets.oneweb.mercedes-benz.com^
 @@||assets.sb-cd.com^
 @@||assets.youlai.cn^
+@@||at.deutsche-bank.de^
+@@||at.dslbank.de^
+@@||at.norisbank.de^
+@@||at.postbank.de^
 @@||at.umeng.com^
 @@||audid-api-sg.taobao.com^
 @@||audid-api.taobao.com^
@@ -10567,6 +10583,7 @@
 @@||awp-assets.meituan.net^
 @@||b.163.com^
 @@||b.bdstatic.com^
+@@||b.mibank.com^
 @@||b23.tv^
 @@||b3log.org^
 @@||b3logfile.com^
@@ -10577,6 +10594,12 @@
 @@||baike.so.com^
 @@||baikebcs.bdimg.com^
 @@||baixing.com^
+@@||bank.svb.com^
+@@||bankbridge.ai^
+@@||banki.onet.pl^
+@@||banklocal.net^
+@@||banks.adpinfo.com^
+@@||banktoday.de^
 @@||base.cup.com.cn^
 @@||bbs-static.miyoushe.com^
 @@||bbs.huorong.cn^
@@ -10627,6 +10650,7 @@
 @@||bucket-ynote-online-cdn.note.youdao.com^
 @@||bud.iqiyi.com^
 @@||bug.mcmod.cn^
+@@||bup.bankofamerica.com^
 @@||buy.itunes.apple.com^
 @@||c.58cdn.com.cn^
 @@||c.duomai.com^
@@ -10716,6 +10740,7 @@
 @@||channels.weixin.qq.com^
 @@||chat.deepseek.com^
 @@||chat.doubao.com^
+@@||chatbot.akbank.com^
 @@||checkcoverage.apple.com^
 @@||chrome-infra-packages.appspot.com^
 @@||ci.xiaohongshu.com^
@@ -10859,11 +10884,18 @@
 @@||console-intl.huaweicloud.com^
 @@||console.cloud.tencent.com^
 @@||console.huaweicloud.com^
+@@||consorsbank.fr^
 @@||consumerapp-1251779293.image.myqcloud.com^
 @@||contacts.icloud.com^
 @@||content-autofill.googleapis.com^
 @@||content-open.douyin.com^
+@@||content.connexion.hellobank.fr^
+@@||content.connexion.monespace.hellobank.fr^
+@@||content.ingbank.pl^
+@@||content.prev.connexion.hellobank.fr^
+@@||content22.citibankonline.com^
 @@||contentcenter-vali-drcn.dbankcdn.com^
+@@||cookies.capitalbankgroup.com^
 @@||coolapk-oss-image.oss-cn-hangzhou.aliyuncs.com^
 @@||coop.voicecloud.cn^
 @@||copilot.tencent.com^
@@ -10906,13 +10938,16 @@
 @@||crl3.apple.com^
 @@||crl4.apple.com^
 @@||cros-updates-serving.appspot.com^
+@@||cs.bankmillennium.pl^
 @@||csi.gstatic.com^
 @@||css.tv.itc.cn^
 @@||css.yhdmtu.xyz^$domain=iyinghua.io|yinghua8.tv
 @@||cstaticdun-v6.126.net^
 @@||cstaticdun.126.net^
 @@||cstore.koubei.com^
+@@||csvt002.harrisbank.com^
 @@||ctldl.windowsupdate.com^
+@@||ctp1.bforbank.com^
 @@||ctrip.com^
 @@||cube.meituan.com^
 @@||cube.meituan.net^
@@ -10922,6 +10957,7 @@
 @@||d*.static.yximgs.com^
 @@||d.bilibili.com^
 @@||d.bmcx.com^
+@@||d.hypobank.ch^
 @@||d.ifengimg.com^
 @@||d.sinaimg.cn^
 @@||d.toutiao.com^
@@ -10929,24 +10965,58 @@
 @@||d1z2jf7jlzjs58.cloudfront.net^
 @@||d2na2p72vtqyok.cloudfront.net^
 @@||da.mmarket.com^
+@@||da.rabobank.nl^
 @@||danbooru.donmai.us^
 @@||dangbei.com^
 @@||dashi.163.com^
+@@||data.accionista.caixabank.com^
+@@||data.alerts.business.deutsche-bank.de^
+@@||data.alerts.business.postbank.de^
+@@||data.alerts.deutsche-bank.de^
+@@||data.alerts.norisbank.de^
+@@||data.alerts.postbank.de^
 @@||data.bilibili.com^
+@@||data.business.deutsche-bank.de^
+@@||data.business.postbank.de^
+@@||data.clientes.caixabankpc.com^
 @@||data.dangbei.com^
+@@||data.dev-ajo.caixabank.com^
+@@||data.dev.business.deutsche-bank.de^
+@@||data.devbusiness.deutsche-bank.de^
+@@||data.devinvestmentbank.db.com^
+@@||data.devwealth.deutsche-bank.de^
 @@||data.flurry.com^
+@@||data.inbank.it^
 @@||data.mistat.*xiaomi.com^
 @@||data.mistat.intl.xiaomi.com^
 @@||data.mistat.xiaomi.com^
+@@||data.notification.investmentbank.db.com^
+@@||data.notification.openbank.com^
+@@||data.novedades.openbank.es^
 @@||data.onelap.cn^
 @@||data.sec*.miui.com^
 @@||data.sec.miui.com^
+@@||data.servicemail.danskebank.dk^
 @@||data.services.jetbrains.com^
+@@||data.uat.alerts.business.deutsche-bank.de^
+@@||data.uat.alerts.deutsche-bank.de^
+@@||data.uat.business.deutsche-bank.de^
+@@||data.uat.business.postbank.de^
+@@||data.uat.test.sparebank1.no^
+@@||data.uatbusiness.deutsche-bank.de^
+@@||data.uatbusiness.postbank.de^
+@@||data.uatinvestmentbank.db.com^
+@@||data.uatwealth.deutsche-bank.de^
+@@||data.updates.openbank.com^
 @@||data.vivo.com^
 @@||data.vod.itc.cn^
+@@||data.wealth.deutsche-bank.de^
 @@||data.ximalaya.com^
 @@||data.youku.com^
 @@||dc.sigmob.cn^
+@@||dcjm-tms.gestalterbank.de^
+@@||dcjm-tms.hannoversche-volksbank.de^
+@@||dcjm-tms.volksbank-stuttgart.de^
 @@||dcloud.net.cn^
 @@||dcms.1688.com^
 @@||dd.myapp.com^
@@ -11008,6 +11078,7 @@
 @@||docs.trae.ai^
 @@||docs.trae.cn^
 @@||docs.vilinko.com^
+@@||dollarbank.fmservice.com^
 @@||domains-ws.revved.com^
 @@||dorado.xiaojukeji.com^
 @@||dorangesource.alicdn.com^
@@ -11072,6 +11143,7 @@
 @@||dxy.com^
 @@||dy-pic0.iqiyipic.com^
 @@||e-hentai.org^
+@@||e.synchronybank.com^
 @@||e.weather.com.cn^
 @@||e3f49eaa46b57.cdn.sohucs.com^
 @@||eastus.api.speech.microsoft.com^
@@ -11084,7 +11156,11 @@
 @@||ecombdapi.com^
 @@||ecombdimg.com^
 @@||edge.activity.windows.com^
+@@||edge.bangkokbank.com^
+@@||edge.deutsche-bank.de^
 @@||edge.microsoft.com^
+@@||edge.norisbank.de^
+@@||edge.postbank.de^
 @@||edith.xiaohongshu.com^
 @@||edu-image.nosdn.127.net^
 @@||efe.snssdk.com^
@@ -11094,6 +11170,33 @@
 @@||ei.phncdn.com^
 @@||em-h.phncdn.com^
 @@||em.phncdn.com^
+@@||email.alerts.business.deutsche-bank.de^
+@@||email.alerts.business.postbank.de^
+@@||email.alerts.deutsche-bank.de^
+@@||email.alerts.norisbank.de^
+@@||email.alerts.postbank.de^
+@@||email.business.deutsche-bank.de^
+@@||email.business.postbank.de^
+@@||email.dev.business.deutsche-bank.de^
+@@||email.dev.news.deutsche-bank.de^
+@@||email.devbusiness.deutsche-bank.de^
+@@||email.devinvestmentbank.db.com^
+@@||email.devnews.deutsche-bank.de^
+@@||email.devnews.norisbank.de^
+@@||email.news.deutsche-bank.de^
+@@||email.news.investmentbank.db.com^
+@@||email.news.norisbank.de^
+@@||email.news.postbank.de^
+@@||email.notification.investmentbank.db.com^
+@@||email.uat.alerts.business.deutsche-bank.de^
+@@||email.uat.alerts.deutsche-bank.de^
+@@||email.uat.business.deutsche-bank.de^
+@@||email.uat.business.postbank.de^
+@@||email.uat.news.deutsche-bank.de^
+@@||email.uat.news.postbank.de^
+@@||email.uatbusiness.deutsche-bank.de^
+@@||email.uatbusiness.postbank.de^
+@@||email.uatinvestmentbank.db.com^
 @@||emas-link-service.aliyuncs.com^
 @@||embedwish.com^
 @@||emoji.bj.bcebos.com^
@@ -11146,6 +11249,7 @@
 @@||fc.kejiweixun.com^
 @@||fc3tn.baidu.com^
 @@||fc5tn.baidu.com^
+@@||fcbanking.fmservice.com^
 @@||fcount-api.webapp.163.com^
 @@||fdfs.xmcdn.com^
 @@||fe-static.xhscdn.com^
@@ -11172,6 +11276,7 @@
 @@||findphone.vivo.com.cn^
 @@||fino.svc.litv.tv^
 @@||firebase.googleapis.com^
+@@||firstbank.fmservice.com^
 @@||flash.sec.intl.miui.com^
 @@||flash.sec.miui.com^
 @@||flash.taobao.com^
@@ -11180,6 +11285,7 @@
 @@||fmip.icloud.com^
 @@||fonts.googleapis.com^
 @@||fonts.gstatic.com^
+@@||forms.bankersalmanac.com^
 @@||forum.trae.cn^
 @@||forums.oneplus.com^
 @@||forums.stardock.com^
@@ -11233,6 +11339,7 @@
 @@||gdown.baidu.com^
 @@||gdtimg.com^
 @@||gelbooru.com^
+@@||genesisbank.com^
 @@||genshin.hoyoverse.com^
 @@||get.shouji.sogou.com^
 @@||get.sogou.com^
@@ -11256,9 +11363,12 @@
 @@||gk.sina.cn^
 @@||gl.zle.com^
 @@||global-search.browser.miui.com^
+@@||globalbank.us^
+@@||globalbanking.wolterskluwer.com^
 @@||gm.163.com^
 @@||gm.mmstat.com^
 @@||gma.alicdn.com^
+@@||go.keybankcenter.com^
 @@||google-analytics.com^
 @@||googleadservices.com^
 @@||googletagmanager.com^
@@ -11308,6 +11418,8 @@
 @@||h5s.kuwo.cn^
 @@||h5static.cc.163.com^
 @@||h5static.kuwo.cn^
+@@||haaranalyse.bankofhair.de^
+@@||hairanalysis.bankofhair.eu^
 @@||hanime1.me^
 @@||haohuo.jinritemai.com^ 
 @@||haohuo.snssdk.com^
@@ -11316,6 +11428,8 @@
 @@||haokawx.lot-ml.com^
 @@||haoma.163.com^
 @@||hapi.hi.163.com^
+@@||harbor.freestorefoodbank.org^
+@@||hausbank-ssk-cuxhaven.de^
 @@||hc.tdm.qq.com^
 @@||hcjs.nv7s.com^
 @@||hclips.ahcdn.com^
@@ -11330,6 +11444,7 @@
 @@||hermes.hupu.com^
 @@||heroku.com^
 @@||heyi-acs.cp31.ott.cibntv.net^
+@@||hi.wooribank.com^
 @@||hikaku-sitatter.com^
 @@||hilink.huawei.com^
 @@||himg.bdimg.com^
@@ -11404,6 +11519,7 @@
 @@||id.uc.cn^
 @@||id1.cloud.huawei.com^
 @@||id6.me^
+@@||ida.webank.com^
 @@||identity.stardock.com^
 @@||idmb.register.xmpush.global.xiaomi.com^
 @@||idmsa.apple.com^
@@ -11423,13 +11539,17 @@
 @@||im.soulapp.cn^
 @@||image.9game.cn^
 @@||image.coolapk.com^
+@@||image.kfw-entwicklungsbank.de^
+@@||image.kfw-ipex-bank.de^
 @@||image.quark.cn^
 @@||image.uc.cn^
 @@||image.yijoys.com^
 @@||imagecdn.clips4sale.com^
+@@||images.e.hillsbank.com^
 @@||images.google.cn^
 @@||images.google.com.hk^
 @@||images.google.com^
+@@||images.info.resursbank.se^
 @@||images.nvidiagrid.net^
 @@||images.qqshow.gtimg.com^
 @@||images1-focus-opensocial.googleusercontent.com^
@@ -11497,7 +11617,11 @@
 @@||in.appcenter.ms^
 @@||increase-openapi.soulapp.cn^
 @@||inews.gtimg.com^
+@@||info.bankintelligence.fiserv.com^
+@@||info.rewards.commercebank.com^
+@@||info.tidbank.no^
 @@||info.zb.qq.com^
+@@||information.atlanticunionbank.com^
 @@||ingest.sentry.io^
 @@||init.itunes.apple.com^
 @@||inporn.com^
@@ -11591,6 +11715,7 @@
 @@||jytechs.in^
 @@||k.sinaimg.cn^
 @@||kankan.xunlei.com^
+@@||karasserybank.com^
 @@||kdocs.cn^
 @@||keepassxc.org^
 @@||kemono.party^
@@ -11684,8 +11809,13 @@
 @@||line3-h5-mobile-api.biligame.com^
 @@||line3-h5-pc-api.biligame.com^
 @@||line3-statics-h5-mobile-api.biligame.net^
+@@||link.healthbank.io^
+@@||link.lloydsbank.com^
 @@||link.mcmod.cn^
 @@||link.zhihu.com^
+@@||links.commercialemails.lloydsbank.com^
+@@||links.emails.international.lloydsbank.com^
+@@||links.insurance.lloydsbank.com^
 @@||linux.do^
 @@||littleskin.cn^
 @@||liuyun.io^
@@ -11854,6 +11984,7 @@
 @@||mdevstat.qqlive.qq.com^
 @@||mdgram.app^
 @@||mdm.openapi.360.cn^
+@@||mdws.cwbank.com^
 @@||me-api.jd.com^
 @@||med-fe.cdn.bcebos.com^
 @@||media.9game.cn^
@@ -11890,6 +12021,10 @@
 @@||missav.ai^
 @@||missav.live^
 @@||missav.ws^
+@@||mit.deutsche-bank.de^
+@@||mit.deutschebank.be^
+@@||mit.dslbank.de^
+@@||mit.postbank.de^
 @@||mivideo.cdn.pandora.xiaomi.com^
 @@||mivideo.g.mi.com^
 @@||mix.sina.com.cn^
@@ -12010,6 +12145,7 @@
 @@||news.sina.com.cn^
 @@||newvip-cdn.zhhainiao.com^
 @@||next.itellyou.cn^
+@@||nexus.tdbank.com^
 @@||nhentai.com^
 @@||nhentai.net^
 @@||nileapi.market.xiaomi.com^
@@ -12026,6 +12162,9 @@
 @@||now.bdstatic.com^
 @@||npm.cdn-go.cn^
 @@||npm.elemecdn.com^
+@@||nsc.iombank.com^
+@@||nsc.ulsterbank.com^
+@@||nsc.ulsterbank.ie^
 @@||nsclick.baidu.com^
 @@||nstool.netease.com^
 @@||o.alicdn.com^
@@ -12067,6 +12206,9 @@
 @@||obus-dc20058-cn.heytapmobi.com^
 @@||ocsp.apple.com^
 @@||ocsp2.apple.com^
+@@||om-ssl.consorsbank.de^
+@@||omni.cn.saxobank.com^
+@@||omni.synchronybank.com^
 @@||omofun.link^
 @@||one.one.one.one^
 @@||onegoods.nosdn.127.net^
@@ -12129,6 +12271,9 @@
 @@||p1-lm.adukwai.com^
 @@||p1-sign.douyinpic.com^
 @@||p1-tt.byteimg.com^
+@@||p1.danskebank.dk^
+@@||p1.danskebank.fi^
+@@||p1.danskebank.ie^
 @@||p1.douyinpic.com^
 @@||p1.meituan.net^
 @@||p11-sign.douyinpic.com^
@@ -12139,6 +12284,11 @@
 @@||p2-game.kskwai.com^
 @@||p2-lm.adbkwai.com^
 @@||p2-lm.adukwai.com^
+@@||p2.danskebank.dk^
+@@||p2.danskebank.fi^
+@@||p2.danskebank.ie^
+@@||p2.danskebank.no^
+@@||p2.danskebank.se^
 @@||p26-sign.bdxiguaimg.com^
 @@||p26-sign.douyinpic.com^
 @@||p26-sign.toutiaoimg.com^
@@ -12212,6 +12362,9 @@
 @@||p9.douyinpic.com^
 @@||pacaio.match.qq.com^
 @@||packagebssdlbig.tx.kugou.com^
+@@||pages.connect.columbiabank.com^
+@@||pages.contact.umpquabank.com^
+@@||pages.e.chooseumpquabank.com^
 @@||pages.github.com^
 @@||pan.quark.cn^
 @@||pan.xunlei.com^
@@ -12321,12 +12474,14 @@
 @@||portal.ik.weiyunjian.com^
 @@||portal.volccdn.com^
 @@||pp.myapp.com^
+@@||prealpha.go.levelbank.com^
 @@||preview-jupiter.sys.miui.com^
 @@||privatehomeclips.com^
 @@||pro.bugly.qq.com^
 @@||pro.m.jd.com^
 @@||prod-chat-kimi-tos.moonshot.cn^
 @@||prod-chat-kimi.tos-cn-beijing.volces.com^
+@@||products.gobankingrates.com^
 @@||profile-avatar.csdnimg.cn^
 @@||profile.csdnimg.cn^
 @@||proxy-tf-all-ws.bilivideo.com^
@@ -12411,6 +12566,7 @@
 @@||reader.browser.miui.com^
 @@||reading.snssdk.com^
 @@||readstatic.zhulang.com^
+@@||ready.capitalbankgroup.com^
 @@||recmd.html5.qq.com^
 @@||redditmedia.com^
 @@||redirector.gvt1.com^
@@ -12420,8 +12576,11 @@
 @@||register.xmpush.global.xiaomi.com^
 @@||register.xmpush.xiaomi.com^
 @@||registry.npmmirror.com^
+@@||relay.bankofbotetourt.com^
+@@||relay.southatlantic.bank^
 @@||release.liuyun.io^
 @@||reminders.icloud.com^
+@@||renaultbankdirekt.efscle.com^
 @@||render-prod-backup-tile.amap.com^
 @@||render.amap.com^
 @@||report.dingtalk.com^
@@ -12505,6 +12664,7 @@
 @@||s3.voicecloud.cn^
 @@||s3plus-img.meituan.net^
 @@||s3plus.meituan.net^
+@@||santanderbank.fr^
 @@||saomiao.51240.com^
 @@||saomiao.bmcx.com^
 @@||saucenao.com^
@@ -12539,11 +12699,14 @@
 @@||sec-cdn.static.xiaomi.net^
 @@||sec.resource.xiaomi.net^
 @@||second-floor-pro.pf.jd.com^
+@@||secureforms.bankersalmanac.com^
 @@||securemetrics.apple.com^
 @@||security.taobao.com^
 @@||security.vivo.com^
 @@||self.events.data.microsoft.com^
 @@||sentry.zhuanzhuan.com^
+@@||server.maquininhasz7bank.com^
+@@||service.hcob-bank.de^
 @@||service.mkey.163.com^
 @@||service.oneplus.com^
 @@||service.vivo.com^
@@ -12589,6 +12752,8 @@
 @@||smartcard.apps.coloros.com^
 @@||smarthome-drcn.dbankcdn.com^
 @@||smartrobot-drcn.dbankcdn.com^
+@@||sms.business.deutsche-bank.de^
+@@||sms.business.postbank.de^
 @@||smsks1.cmpassport.com^
 @@||snowflake.qq.com^
 @@||sns-avatar-qc.xhscdn.com^
@@ -12623,8 +12788,14 @@
 @@||sqimg.qq.com^
 @@||srf.xunfei.cn^
 @@||srv.sec.miui.com^
+@@||ss.bankingreview.nl^
 @@||ss.map.baidu.com^
 @@||ss.phncdn.com^
+@@||ss.probanker.no^
+@@||ss.thaicreditbank.com^
+@@||sscapi.outerbanksjeeprentals.com^
+@@||ssdc.easybank.at^
+@@||ssg.isabellabank.com^
 @@||ssj-1256119282.cos.ap-guangzhou.myqcloud.com^
 @@||ssl-cdn.static.browser.mi-img.com^
 @@||ssl.gstatic.com^
@@ -12695,6 +12866,10 @@
 @@||status.deepseek.com^
 @@||statusapi.micloud.xiaomi.net^
 @@||stawritecdn.yuewen.com^
+@@||stbg.bankonline.sboff.com^
+@@||stbg.standardbank.cd^
+@@||stbg.standardbank.com^
+@@||stbg.standardbank.mu^
 @@||steamcommunity.com^
 @@||storage.360buyimg.com^
 @@||storage.jd.com^
@@ -12731,9 +12906,15 @@
 @@||support.oneplus.com^
 @@||support.vivo.com^
 @@||support.weixin.qq.com^
+@@||supporters.redbankgreen.com^
 @@||surrit.com^
 @@||survey.feelgood.cn^
 @@||sv.map.baidu.com^
+@@||svi.online.sberbank.ru^
+@@||swa.asnbank.nl^
+@@||swa.devolksbank.nl^
+@@||swa.regiobank.nl^
+@@||swa.snsbank.nl^
 @@||swap.stu.126.net^
 @@||swimg1.hstdyf.com^
 @@||sysdk.cl2009.com^
@@ -12773,7 +12954,9 @@
 @@||tbv.sb-cd.com^
 @@||tcbox.baidu.com^
 @@||tdid.m.qq.com^
+@@||teal.openbank.com^
 @@||teams.live.com^
+@@||test.go.provident.bank^
 @@||test.nextdns.io^
 @@||th.bing.com^
 @@||thecubexguide.com^
@@ -12813,6 +12996,7 @@
 @@||track.sohu.com^
 @@||tracker.ai.xiaomi.com^
 @@||tracker.didistatic.com^
+@@||tradabank.com^
 @@||trade-acs.m.taobao.com^
 @@||train.17u.cn^
 @@||translator.qq.com^
@@ -12879,6 +13063,9 @@
 @@||unisdk.update.netease.com^
 @@||unpkg.com^
 @@||unpkg.zhimg.com^
+@@||unsub.markadsmal.islandsbanki.is^
+@@||unsubscribe.interbank.pe^
+@@||unsubscribe.updates.openbank.com^
 @@||uop.quark.cn^
 @@||up.cm.ksmobile.com^
 @@||upage.imtt.qq.com^
@@ -12992,6 +13179,7 @@
 @@||vip.xunlei.com^
 @@||vip.youku.com^
 @@||vip1.kuwo.cn^
+@@||visor.sberbank.ru^
 @@||vjav.com^
 @@||vjav0.ahcdn.com^
 @@||vm.gtimg.cn^
@@ -13011,7 +13199,9 @@
 @@||w.pandora.xiaomi.com^
 @@||w1.kskwai.com^
 @@||w2.kskwai.com^
+@@||w3.aktionaersbank.de^
 @@||w8.com.cn^
+@@||wa.devolksbank.nl^
 @@||waapdg.jd.com^
 @@||waimai-guide.ele.me^
 @@||waimai.ele.me^
@@ -13030,8 +13220,15 @@
 @@||we.tl^
 @@||weather-api-cn.allawntech.com^
 @@||weatherapi.market.xiaomi.com^
+@@||web.bankofscotland.de^
+@@||web.hikari-softbank.com^
+@@||web.uat.test.sparebank1.no^
 @@||web.vip.miui.com^
 @@||webapi.amap.com^
+@@||webapp.epost.rhbank.no^
+@@||webapp.epost.sparebank1oa.no^
+@@||webapp.post.sr-bank.no^
+@@||webapp.uat.test.sparebank1.no^
 @@||webapps.mimikko.cn^
 @@||webcast-open.douyin.com^
 @@||webcast.amemv.com^
@@ -13060,6 +13257,7 @@
 @@||wmapi-mt.meituan.com^
 @@||wmflabs.org^
 @@||wodenongtian.com^
+@@||won.wooribank.com^
 @@||woniu.com^
 @@||woocall.sina.com.cn^
 @@||work.weixin.qq.com^
@@ -13102,6 +13300,7 @@
 @@||www.apple.com.cn^
 @@||www.apple.com^
 @@||www.appleiphonecell.com^
+@@||www.bankofcounty.com^
 @@||www.bilibili.com^
 @@||www.biligame.com^
 @@||www.bing.com^
