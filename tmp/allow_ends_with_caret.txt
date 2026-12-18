@@ -480,6 +480,7 @@
 @@||archive.stardock.com^
 @@||arenascan.com^
 @@||article.zlink.toutiao.com^
+@@||as.baidu.com^
 @@||as.weixin.qq.com^
 @@||ascdn.baidu.com^
 @@||assets-www.xbox.com^
@@ -1362,6 +1363,7 @@
 @@||haaranalyse.bankofhair.de^
 @@||hairanalysis.bankofhair.eu^
 @@||hanime1.me^
+@@||haohuo.jinritemai.com^
 @@||haohuo.snssdk.com^
 @@||haoka.lot-ml.com^
 @@||haokan.baidu.com^
@@ -3074,6 +3076,7 @@
 @@||v1.jinrishici.com^
 @@||v11-fq-tts.fqnovelvod.com^
 @@||v16m-default.akamaized.net^
+@@||v2-tube.adukwai.com^
 @@||v2.get.sogou.com^
 @@||v2.jinrishici.com^
 @@||v26-fq-tts.fqnovelvod.com^
@@ -3081,6 +3084,7 @@
 @@||v3-fq-tts.fqnovelvod.com^
 @@||v3-novelapp.fqnovelvod.com^
 @@||v3-ppx.ixigua.com^
+@@||v4-tube.adukwai.com^
 @@||v5-novelapp.fqnovelvod.com^
 @@||v6-fq-tts.fqnovelvod.com^
 @@||v6-nimg.ws.126.net^
