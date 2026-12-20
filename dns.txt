@@ -20565,7 +20565,6 @@
 ||app.ziptoss.com^
 ||app.zirtue.com^
 ||app.zmail.zionsbank.com^
-||app.zol.com.cn^
 ||app.zwilling.com^
 ||app01.nodes.gslb.mi-idc.com^
 ||app02.nodes.gslb.mi-idc.com^
@@ -140680,7 +140679,6 @@
 ||xiaxuanfu.com^
 ||xiazai.cdren.com^
 ||xiazai.downok.com^
-||xiazai.zol.com.cn^
 ||xiazaijd.click^
 ||xib.deep5ky.ru^
 ||xibao100.com^
