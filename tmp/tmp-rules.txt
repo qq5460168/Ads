@@ -9978,17 +9978,18 @@
 13.226.198.225 thetvdb.com
 13.226.254.58 image.tmdb.org
 133.237.176.198 hb.afl.rakuten.co.jp
+140.248.165.194               github.global.ssl.fastly.net
 140.82.112.18 github.community
+140.82.112.22                 api.individual.githubcopilot.com
+140.82.112.22                 central.github.com
+140.82.112.22                 collector.github.com
+140.82.112.25                 alive.github.com
+140.82.112.25                 live.github.com
 140.82.112.25 live.github.com
-140.82.112.26                 live.github.com
-140.82.113.18                 github.community
-140.82.113.21                 api.individual.githubcopilot.com
+140.82.113.21                 education.github.com
 140.82.113.21 collector.github.com
-140.82.113.26                 alive.github.com
 140.82.113.26 alive.github.com
-140.82.114.21                 collector.github.com
-140.82.114.21                 education.github.com
-140.82.114.22                 central.github.com
+140.82.114.17                 github.community
 142.250.107.188 alt6-mtalk.google.com #US
 142.250.115.188     alt6-mtalk.google.com
 142.250.115.188 alt7-mtalk.google.com #US
@@ -10003,15 +10004,14 @@
 142.251.127.188 alt5-mtalk.google.com #JP
 142.251.170.188 alt1-mtalk.google.com #TW
 142.251.8.188 alt6-mtalk.google.com
-146.75.45.194                 github.global.ssl.fastly.net
 146.75.48.133 media.githubusercontent.com
 146.75.48.133 objects.githubusercontent.com
 146.75.48.133 raw.githubusercontent.com
 146.75.48.133 release-assets.githubusercontent.com
-150.171.110.101               vscode.dev
+150.171.110.105               vscode.dev
 151.101.76.133 raw.github.com
-16.15.214.135                 github-production-user-asset-6210df.s3.amazonaws.com
-16.15.229.30                  github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.238.139                 github-production-release-asset-2e65be.s3.amazonaws.com
+16.182.40.162                 github-com.s3.amazonaws.com
 163.com##.freeVip
 163.com##.js-open-app
 173.194.202.188     alt4-mtalk.google.com
@@ -10025,8 +10025,6 @@
 183.136.207.132 ultimateota.d.miui.com
 184.85.65.125 steamcommunity.com
 184.85.65.125 www.steamcommunity.com
-185.199.108.215               github.githubassets.com
-185.199.110.105               github.blog
 185.199.110.133               avatars.githubusercontent.com
 185.199.110.133               avatars0.githubusercontent.com
 185.199.110.133               avatars1.githubusercontent.com
@@ -10063,6 +10061,8 @@
 185.199.110.153 topjohnwu.github.io
 185.199.110.154 docs.github.com
 185.199.110.154 github.githubassets.com  #网页排版
+185.199.110.215               github.githubassets.com
+185.199.111.105               github.blog
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##.bot-per-context
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='album_related'],[data-group^='all_bottom']
 18comic.org,18comic.vip,jmcomic1.city,jmcomic1.win,jmcomic1.group##[data-group^='photo_center_']
@@ -10080,7 +10080,7 @@
 20.200.245.247 github.com
 20.205.243.166                github.com
 20.205.243.168                api.github.com
-20.247.166.65                 codeload.github.com
+20.247.166.64                 gist.github.com
 20.43.185.14 github.dev
 208.80.154.224 zh.wikipedia.org
 216.239.32.40 translate-pa.googleapis.com
@@ -10117,12 +10117,12 @@
 47.102.115.14 translate.googleapis.com
 47.246.37.220 bigota.d.miui.com
 47.246.37.220 hugeota.d.miui.com
-52.216.24.224                 github-com.s3.amazonaws.com
-52.217.231.130                github-cloud.s3.amazonaws.com
+52.217.128.186                github-production-user-asset-6210df.s3.amazonaws.com
+52.217.90.112                 github-production-repository-file-5c1aeb.s3.amazonaws.com
 52movieba.com,acglala.me,acglala.net,awaker.cn,bimiacg4.net,bimiacg5.net,ccav1.com,cdsoso.me,cgown.com,cn163.net,comicat.org,cosersuki.org,dzbhdm.net,epinv.com,eroacg.com,galacg.me,gmgard.com,haochi123.com,hexieshe.cn,hexieshe.com,hexieshe.xyz,hggard.com,hmghmg.com,hmoe11.net,idanmu.ee,ifenpaidy.com,jitapu.com,jitashe.org,jiyingw.vip,kelatv.com,kisssub.org,languang.co,llss.bz,mtrend.cn,mydrivers.com,mzh.ren,nxing.cn,oyksoft.com,souxue8.com,speedtest.cn,tingroom.com,whsir.com,xxshe.info,xxshe.xyz##a[href*=".taobao.com"]
 54.192.73.28 image.tmdb.org
-54.231.165.50                 github-production-release-asset-2e65be.s3.amazonaws.com
-57.155.223.240                gist.github.com
+54.231.228.218                github-cloud.s3.amazonaws.com
+57.155.223.241                codeload.github.com
 5dm.app##[src*="sinaimg.cn"]
 64.233.171.188      alt3-mtalk.google.com
 64.233.188.188 mtalk.google.com
@@ -14254,7 +14254,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||*martrix_bbs.gif
 ||*martrix_bbs.jpg
 ||*msg.qy.net^
-||*novelapp.fqnovelvod.com^
 ||*pangolin*toutiao*.com^
 ||*pangolin-sdk-toutiao*^
 ||*pglstatp-toutiao.com^
@@ -25865,6 +25864,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||abtest-z.qtfm.cn^
 ||abtest.alibaba.com^
 ||abtest.swrve.com^
+||abtest.volceapplog.com^
 ||abtest.wtzw.com^
 ||abtest.ytkjsh.com^
 ||abtest3-misc-hl.zijieapi.com^
@@ -26466,6 +26466,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||ad-balancer.net^
 ||ad-beta.flipboard.com^
 ||ad-bls-tracking.lemino.docomo.ne.jp^
+||ad-brand-activity.soulapp.cn^
 ||ad-brix.com^
 ||ad-cdn.qingting.fm^
 ||ad-cdn.qtfm.cn^
@@ -26497,6 +26498,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||ad-gb.mgid.com^
 ||ad-ggtg-api.37.com.cn^
 ||ad-h5-cdn.soulapp.cn^
+||ad-h5-fe.soulapp-inc.cn^
 ||ad-h5-station-cdn.soulapp.cn^
 ||ad-hatena.com^
 ||ad-img.diyidan.net^
@@ -26914,6 +26916,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||ad.smaato.net^
 ||ad.smartclip.net^
 ||ad.sohu.com^
+||ad.soulapp.cn^
 ||ad.spielothek.so^
 ||ad.spreaker.com^
 ||ad.srvupads.com^
@@ -29600,6 +29603,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||adxst.vivo.com.cn^
 ||adxstatic.vivo.com.cn^
 ||adxtag.online^
+||adxtool.sigmob.cn^
 ||adxvip.com^
 ||adxxx.biz^
 ||adxzju.penti.com^
@@ -31079,6 +31083,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||alinedio.shop^
 ||alineeleuterio.com.br^
 ||alini.de^
+||alink.volceapplog.com^
 ||alinks.outcomes4me.com^
 ||alipay.dajiadou6.com^
 ||aliposite.site^
@@ -33326,12 +33331,10 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api-cfg.52qumao.com^
 ||api-cfg.wtzw.com^
 ||api-cloudfalcon.hismarttv.com^
-||api-cn.open.heytapmobi.com^
 ||api-dc-prod-008.cyou^
 ||api-dc2-prod-02.cyou^
 ||api-dc2-prod-08.cyou^
 ||api-dynhost.hismarttv.com^
-||api-e189.21cn.com^
 ||api-eas.52qumao.com^
 ||api-exc.hiaiabc.com^
 ||api-exponea.o2.cz^
@@ -33344,7 +33347,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api-gps-em.hismarttv.com^
 ||api-gps-na.hismarttv.com^
 ||api-gps.hismarttv.com^
-||api-gw.wtzw.com^
 ||api-hotjar.com^
 ||api-hotmart-tracking-manager.hotmart.com^
 ||api-htp.beizi.biz^
@@ -33366,12 +33368,10 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api-p4.yksdks.com^
 ||api-pixels.easyadsapp.com^
 ||api-push.in.meizu.com^
-||api-sc.wtzw.com^
 ||api-share.mob.com^
 ||api-shoppingguider.hismarttv.com^
 ||api-shoulei-ssl.xunlei.com^
 ||api-t.iqiyi.com^
-||api-ucc.soulapp.cn^
 ||api-unisearch.hismarttv.com^
 ||api-v3.mentamob.com^
 ||api-vidaaasst.hismarttv.com^
@@ -33474,13 +33474,11 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api.exc.mob.com^
 ||api.ezilax.com^
 ||api.faba.pw^
-||api.fanqiesdk.com^
 ||api.fastmoonclimbed.com^
 ||api.files.link^
 ||api.floatingcarforgotten.com^
 ||api.flocktory.com^
 ||api.flygame.io^
-||api.fqnovel.com^
 ||api.fu.xcultur.com^
 ||api.fuck.education^
 ||api.fusepowered.com^
@@ -33524,7 +33522,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api.kwaizt.com^
 ||api.leadbolt.net^
 ||api.learnings.ai^
-||api.liumingye.cn^
 ||api.loadcrate.icu^
 ||api.luckyorange.com^
 ||api.mediation.amberweather.com^
@@ -33555,7 +33552,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api.orbit6crate.coupons^
 ||api.packmusicpro.fun^
 ||api.pingstart.com^
-||api.playlet.qq.com^
 ||api.plyair.com^
 ||api.ppoi.org^
 ||api.primecaster.net^
@@ -33563,7 +33559,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api.push.daoyoudao.com^
 ||api.push.le.com^
 ||api.qcmm07.com^
-||api.qishui.com
 ||api.qttunion.com^
 ||api.qvpublish.com^
 ||api.ra2.xlmc.sec.miui.com^
@@ -33578,13 +33573,11 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api.sae.systems^
 ||api.scwsf.com^
 ||api.shanghailingye.cn^
-||api.share.mob.com^
 ||api.shinybirdwhispered.com^
 ||api.shuzilm.cn^
 ||api.similarweb.com^
 ||api.sina.cn^
 ||api.sleepingrockhappy.com^
-||api.sm.cn^
 ||api.smartnews-ads.com^
 ||api.smilingtrainyellow.com^
 ||api.sprig.com^
@@ -33665,13 +33658,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||api2.kwaixiaodian.com^
 ||api2.play.cn^
 ||api3-normal-c.amemv.com^
-||api3-normal-hl.fqnovel.com^
-||api3-normal-lf.fqnovel.com^
-||api3-normal-lq.fqnovel.com^
 ||api3.branch.io^
-||api5-normal-hl.fqnovel.com^
-||api5-normal-lf.fqnovel.com^
-||api5-normal-lq.fqnovel.com^
 ||api5-normal-quic-lf.ixigua.com^
 ||api5-normal-sinfonlineb.dcarapi.com^
 ||api7.tuisong.baidu.com^
@@ -33747,6 +33734,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||apm.yahoo.co.jp^
 ||apmcx60sm5.com^
 ||apmplus.ap-southeast-1.volces.com^
+||apmplus.hybrid.cn^
 ||apmplus.volces.com^
 ||apmtihukajqmjxd.xyz^
 ||apmtlvnuhj.xyz^
@@ -44863,6 +44851,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||cfzbgrgqlwubd.space^
 ||cfzcluhjpkjug.website^
 ||cfzrh-xqwrv.site^
+||cg.oceanengine.com^
 ||cgbpxcvnophfy.space^
 ||cgbubdilqdjit.online^
 ||cgcg01010ht.com^
@@ -50638,6 +50627,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||d.nordvpn.com^
 ||d.omsnative.de^
 ||d.post-gazette.com^
+||d.qchannel03.cn^
 ||d.reddit.com^
 ||d.rexuebi.com^
 ||d.rp-online.de^
@@ -56582,6 +56572,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||doubleclick.ne.jp^
 ||doubleclick.net^
 ||doubleclick.tv002.com^
+||doublejump.top^
 ||doublemax.net^
 ||doublepimp.com^
 ||doublepimpssl.com^
@@ -57247,6 +57238,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||dsp-impr.youdao.com^
 ||dsp-impr2.youdao.com^
 ||dsp-service.admatic.de^
+||dsp-test-x.jd.com^
 ||dsp-west.nativeads.com^
 ||dsp-x.jd.com.gslb.qianxun.com^
 ||dsp-x.jd.com^
@@ -58600,7 +58592,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||eaoyilbmqypkz.site^
 ||eap.big5.enorth.com.cn^
 ||eap.enorth.com.cn^
-||eapi.tymcdn.com^
 ||earbossysavvy.com^
 ||earclipcopyboy.help^
 ||eardepth-prisists.com^
@@ -61512,7 +61503,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||esculicbottega.cyou^
 ||escwxirouxscm.site^
 ||escy55gxubl6.com^
-||esdk.tymcdn.com^
 ||esdvzpaoagonm.online^
 ||esdykv.com^
 ||esemnjeptffjb.xyz^
@@ -61540,7 +61530,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||esl.lovingforever.pro^
 ||eslbahw.top^
 ||esm.baidu.com^
-||esmapi.dangbei.net^
 ||esmeceno.xyz^
 ||esondvn.ehrydnmdoe.com^
 ||espacoeducar-liza.leftmany.pro^
@@ -61614,7 +61603,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||esvpnjdntgr.com^
 ||esvrzoigbwpqg.site^
 ||esvunifeyiqhk.website^
-||esw.tymcdn.com^
 ||eswfsinghtywb.website^
 ||eswnxpmlpj.xyz^
 ||eswpfkuwyovtm.space^
@@ -62798,12 +62786,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||eytotptf.com^
 ||eytthwyiszpyd.site^
 ||eyukzrfovohmi.space^
-||eyungameapi.tymcdn.com^
-||eyungamesdk.tymcdn.com^
-||eyungamesw.tymcdn.com^
-||eyunosapi.tymcdn.com^
-||eyunossdk.tymcdn.com^
-||eyunossw.tymcdn.com^
 ||eyuqaovwllkth.space^
 ||eyv4jnvu1gzi6zuq.cfd^
 ||eyvpwdldzzrbk.space^
@@ -63652,6 +63634,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||fd02872655.05b9daf35c.com^
 ||fd1.eye.to^
 ||fd2.eye.to^
+||fd2.qchannel03.cn^
 ||fd2722b11f.com^
 ||fd2c05ba60.83c62d9964.com^
 ||fd2k1fa6oe.com^
@@ -74965,6 +74948,8 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||htlbbzjjgmgye.space^
 ||htlbid.com^
 ||htliaproject.com^
+||htls.umeng.com^
+||htls.umengcloud.com^
 ||htmgrl.jollyroom.no^
 ||htmiikehhcspo.online^
 ||html-load.cc^
@@ -81607,6 +81592,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||jimjumssicle.cyou^
 ||jimpaurgoucmogh.net^
 ||jimpreissue.cyou^
+||jimu.tuia.cn^
 ||jinair.nsc.jinair.com^
 ||jinair.sc.jinair.com^
 ||jinbao888.com^
@@ -87025,7 +87011,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||lf3-developer.bytemastatic.com^
 ||lf3-orange.byteorge.com^
 ||lf3-reading.fqnovelpic.com^
-||lf3-reading.fqnovelstatic.com^
 ||lf3-sf-be-pack-sign.pglstatp-toutiao.com^
 ||lf3-short.bytetos.com^
 ||lf3-webcastcdn-tos-sign.douyinstatic.com^
@@ -89200,6 +89185,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||log-api.caoliao.net^
 ||log-api.cli.im^
 ||log-api.huxiu.com^
+||log-api.oceanengine.com^
 ||log-api.pangolin-sdk-toutiao-*.com^
 ||log-api.pangolin-sdk-toutiao-b.com
 ||log-api.pangolin-sdk-toutiao-b.com^
@@ -89415,6 +89401,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||log.prezi.com^
 ||log.pullcenter.live^
 ||log.pvpgang.com^
+||log.qchannel03.cn^
 ||log.qishui.com^
 ||log.quora.com^
 ||log.qvb.qcloud.com^
@@ -110634,12 +110621,15 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||prdqdbzquveuz.online^
 ||prdredir.com^
 ||prdwebcollector.ruetracking.com^
+||pre-aaid.umeng.com^
 ||pre-app.dewu.com^
 ||pre-app.soulapp-inc.cn^
 ||pre-cache.video.iqiyi.com^
 ||pre-employmentservices.adp.com^
 ||pre-m.dewu.com^
+||pre-msg.umengcloud.com^
 ||pre-sdk-config.alibaba-inc.com^
+||pre-ucc.umeng.com^
 ||pre.03porno.com^
 ||pre.102porno.club^
 ||pre.102porno.net^
@@ -110829,6 +110819,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||prettyfruit.pro^
 ||prettysolution.pro^
 ||prettytube.net^
+||preulogs.umeng.com^
 ||preuquqre.com^
 ||prevailharewandering.com^
 ||prevalentalludedtore.com^
@@ -111541,6 +111532,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||psissaifaust.net^
 ||psiwauckiks.net^
 ||pskuagktarplq.space^
+||pslog.umeng.com^
 ||psma02.com^
 ||psmastersendgrid.branch.rocks^
 ||psmds.br1stlefax.ru^
@@ -119054,6 +119046,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||rwzxotvyoolgc.website^
 ||rwzxsuwwuijen.space^
 ||rx-test.capsulecares.com^
+||rx.ad.haolints.com^
 ||rx.capsulecares.com^
 ||rxaap.actonservice.com^
 ||rxaknawcahtqi.xyz^
@@ -121571,7 +121564,9 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||sdkclick.mobile.sina.cn^
 ||sdkconf.adbiding.com^
 ||sdkconf.avlyun.com^
+||sdkconfig.ad.india.xiaomi.com^
 ||sdkconfig.ad.intl.xiaomi.com^
+||sdkconfig.ad.rus.xiaomi.com^
 ||sdkconfig.ad.xiaomi.com.mshome.net^
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.play.aiseet.atianqi.com^
@@ -130374,6 +130369,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||ssp.rambler.ru^
 ||ssp.rutube.ru^
 ||ssp.seznam.cz^
+||ssp.soulapp.cn^
 ||ssp.tadseeker.com^
 ||ssp.tencentmusic.com^
 ||ssp.thescenseproject.com^
@@ -138343,6 +138339,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||tobecation.github.io^
 ||tobewhilst.cfd^
 ||tobipovsem.com^
+||toblog-alink.ctobsnssdk.com^
 ||toblog.ctobsnssdk.com
 ||toblog.ctobsnssdk.com.lan^
 ||toblog.ctobsnssdk.com^
@@ -140456,6 +140453,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||track.shop.atleticodemadrid.com^
 ||track.shop2market.com^
 ||track.shrinkplus.com^
+||track.sigmob.cn^
 ||track.simonton.com^
 ||track.sitetag.us^
 ||track.slickinbox.com^
@@ -142503,6 +142501,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||trustyfine.com^
 ||trustyfruit.com^
 ||trustzonevpn.info^
+||truth.qchannel03.cn^
 ||truthburlap.com^
 ||trutheyesstab.com^
 ||truthful-guard.pro^
@@ -144884,6 +144883,7 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||universalgroup.com.vc^
 ||universalgroup.vc^
 ||universalsrc.com^
+||universe.ad.live^
 ||universe7.top^
 ||universityofinternetscience.com^
 ||universityroadsidecircumstantial.com^
@@ -146797,7 +146797,6 @@ zol.com.cn##A.dingtong.xianshiyouhui
 ||v6-fe-pack.pglstatp-toutiao.com^
 ||v6-gdvod.kwaicdn.com^
 ||v6-novelapp-nxyd.fqnovelvod.com^
-||v6-novelapp.fqnovelvod.com^
 ||v62199.com^
 ||v65hz4cb.b1ondepi8s.ru^
 ||v66-ad.ndcjl.com^
