@@ -426,6 +426,7 @@
 @@||js.hcaptcha.com^$important
 @@||js.intercomcdn.com^$important
 @@||js.stripe.com^$important
+@@||jsapi.qq.com^$important
 @@||launcher-public-service-prod06.ol.epicgames.com^$important
 @@||launcher-website-prod07.ol.epicgames.com^$important
 @@||launcher.store.epicgames.com^$important

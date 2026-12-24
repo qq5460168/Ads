@@ -2073,6 +2073,7 @@
 @@||js.stripe.com^$important
 @@||js.t.sinajs.cn^
 @@||js.tv.itc.cn^
+@@||jsapi.qq.com^$important
 @@||jspassport.ssl.qhimg.com^
 @@||jstatic.3.cn^
 @@||juejin.cn^
