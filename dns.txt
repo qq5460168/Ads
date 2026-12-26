@@ -12800,6 +12800,7 @@
 ||ad.nachtagenten.de^
 ||ad.napilapcsoport.hu^
 ||ad.naver.com^
+||ad.nbxskeji.com^
 ||ad.net-c.com^
 ||ad.net-tool.jp^
 ||ad.netmedia.hu^
@@ -107222,6 +107223,7 @@
 ||sdk-ab-config.aiclk.com^
 ||sdk-ab-config.qquanquan.com^
 ||sdk-ab-config.yunxish.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-analytics-web.cloud.itau.com.br^
 ||sdk-api.beizi.biz^
 ||sdk-api.kidoz.net^
@@ -107306,6 +107308,7 @@
 ||sdkdfjksl.com^
 ||sdkdm.com^
 ||sdkfp.jd.com^
+||sdkg.fancyapi.com^
 ||sdkl.info^
 ||sdklnlsknvcks.com^
 ||sdklog.adintl.cn^
@@ -117037,6 +117040,7 @@
 ||static.everythingnevada.com^
 ||static.ezmob.com^
 ||static.fa-mag.com^
+||static.fancyapi.com^
 ||static.fbcdn.xyz^
 ||static.felixads.com^
 ||static.fengkongcloud.com^
@@ -128339,6 +128343,7 @@
 ||tss.sport2000.fr^
 ||tssyakir.xyz^
 ||tst-link-ccontact.focuscura.com^
+||tstatic.66mobi.com^
 ||tstwomzhxzkhf.site^
 ||tsuh.cn^
 ||tsuwyehyxvis.com^
