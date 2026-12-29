@@ -27303,6 +27303,7 @@
 ||brands.lookfantastic.com^
 ||brands.picklebutnotcucumber.com^
 ||brandshow.58.com^
+||brandvideo.biz.weibo.com^
 ||brani.site^
 ||branialcarabus.help^
 ||brascomarketing.actonservice.com^
@@ -31314,6 +31315,7 @@
 ||chegoboxed.cfd^
 ||chegreacetla.cfd^
 ||cheh9k4t.com^
+||cheka.biz.weibo.com^
 ||chekhovarish.cfd^
 ||chekrilsoumpoab.net^
 ||chelaology.com^
@@ -97030,6 +97032,8 @@
 ||preitem.wshareit.com^
 ||prelandappslab.com^
 ||prelecdjladde.website^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||preloanplanum.cfd^
 ||prelude69.com^
 ||premierbuyer.edm.globalsources.com^
@@ -107892,6 +107896,7 @@
 ||sdk.zhangyuyidong.cn^
 ||sdk2xr232.top^
 ||sdk4push.com^
+||sdkaction.biz.weibo.com^
 ||sdkapi-prod.dfinery.ai^
 ||sdkapi.cloooud.com^
 ||sdkapi.richmob.cn^
@@ -107901,8 +107906,10 @@
 ||sdkauth.hpplay.cn^
 ||sdkc.vervegroupinc.net^
 ||sdkcfg.adintl.cn^
+||sdkclick.biz.weibo.com^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.adbiding.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.ad.india.xiaomi.com^
@@ -107925,6 +107932,7 @@
 ||sdklog.uu.cc^
 ||sdklog.zhangyuyidong.cn^
 ||sdkm.w.inmobi.cn^
+||sdkmonitor.biz.weibo.com^
 ||sdknext.com^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
@@ -108693,6 +108701,7 @@
 ||seedapp-creative.s3.amazonaws.com^
 ||seedlingneurotic.com^
 ||seedlingsaudacious.com^
+||seeds-sina.xycdn.com^
 ||seefiouewvgfl.space^
 ||seegroucho.net^
 ||seehewasde.org^
@@ -109551,6 +109560,7 @@
 ||sh-qiruizx.com^
 ||sh.apigw.tencentcs.com^
 ||sh.b.inhaabit.com^
+||sh.jd.com^
 ||sh.qihoo.com^
 ||sh.shuqw.com^
 ||sh0w-me-h0w.net^
@@ -135345,6 +135355,7 @@
 ||vryjackjkxpov.online^
 ||vrzbtcmdbzyiq.online^
 ||vrzmfy.fool.com^
+||vs.biz.weibo.com^
 ||vs.cl0udland.ru^
 ||vs.cloudsh1ft.ru^
 ||vs.funshion.com^
